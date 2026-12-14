@@ -8,7 +8,7 @@ const { s } = Astro.props;
     <div class="paths">
       {s.cards?.map((c) => (
         <a class="path reveal" href={c.href}>
-          <img src={c.image} alt="" />
+          <figure><img src={c.image} alt="" loading="lazy" /></figure>
           <small>{c.kicker}</small>
           <h3>{c.title}</h3>
           <p>{c.text}</p>

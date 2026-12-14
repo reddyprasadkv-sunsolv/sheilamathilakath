@@ -32,6 +32,7 @@ To publish the editor online for the client: `cd studio && npm run deploy`.
   - *Wording:* every button, form label, message and the breathing exercise.
   - *Search & analytics:* site name, description, sharing image, Google Analytics, Search Console.
 - **Pages:** add, remove, reorder and edit sections, including the quiz, meditations (upload audio) and sign-up forms. Switch a page off instead of deleting it.
+- **Page layouts:** each top banner can be full screen, shorter, words beside a picture, or words only; card lists can be a grid, large tiles or a numbered list.
 - **Testimonials** and **Shop** (books and cards, with cover, price and payment link).
 
 Colours, fonts and layout are part of the design and are changed in code (`src/styles/global.css`).
@@ -64,5 +65,6 @@ It is a snapshot: after changing content in the CMS, run the command again.
 
 - Final text and menu from the client.
 - Client approval of the draft wording.
+- Original photos: the portrait, two book covers and two wide photos still load from the old Graphy server and will break when that account closes.
 - Legal review of the privacy policy, terms and refund policy.
 - Razorpay links, shop covers and prices, meditation audio, Web3Forms key.

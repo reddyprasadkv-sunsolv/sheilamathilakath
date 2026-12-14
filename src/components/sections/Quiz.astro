@@ -7,6 +7,7 @@ const t = settings.text;
     <div class="quiz" data-quiz>
       {s.questions?.map((q, i) => (
         <div class="fade" data-step hidden={i !== 0}>
+          <span class="meter" style={`width:${((i + 1) / s.questions.length) * 100}%`}></span>
           <p class="count">{t.quizCount.replace('{n}', i + 1).replace('{total}', s.questions.length)}</p>
           <h3>{q.question}</h3>
           <div class="options">{q.answers?.map((a) => <button type="button" class="option" data-result={a.result}>{a.label}</button>)}</div>

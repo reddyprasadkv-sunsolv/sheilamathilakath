@@ -6,7 +6,7 @@ const { s, settings } = Astro.props;
   <div class="wrap split top">
     <div class="reveal">
       <p class="eyebrow">{s.eyebrow}</p>
-      <h2 style="margin-bottom:32px">{s.heading} <em>{s.headingEm}</em></h2>
+      <h2 style="margin-bottom:32px">{s.heading}{' '}<em>{s.headingEm}</em></h2>
       <ul class="checks">{s.included?.map((i) => <li>{i}</li>)}</ul>
     </div>
     <div class="reveal stack">

@@ -7,7 +7,7 @@ const { s, settings } = Astro.props;
     {s.columns?.map((c) => (
       <div class="reveal">
         <p class="eyebrow">{c.eyebrow}</p>
-        <h2 style="margin-bottom:32px">{c.heading} <em>{c.headingEm}</em></h2>
+        <h2 style="margin-bottom:32px">{c.heading}{' '}<em>{c.headingEm}</em></h2>
         <ul class="tags">{c.tags?.map((t) => <li>{t}</li>)}</ul>
         {c.button && <div class="btns"><Button button={c.button} phone={settings.phone} /></div>}
       </div>

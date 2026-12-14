@@ -6,6 +6,9 @@
     ["footerFollow", "Footer: third column heading", "Follow"],
     ["footerWhatsApp", "Footer: WhatsApp link", "WhatsApp"],
     ["footerCommunity", "Footer: community link", "WhatsApp community"],
+    ["footerCredit", "Footer: design credit, first line", "Thoughtfully Designed and Developed by"],
+    ["footerCreditName", "Footer: design credit, studio name", "Sunsolv Technologies"],
+    ["footerCreditLink", "Footer: design credit web address", "https://www.sunsolv.in"],
     ["notFoundHeading", "Missing page: heading", "This path ends"],
     ["notFoundHighlight", "Missing page: highlighted word", "here."],
     ["notFoundButton", "Missing page: button", "Back to the beginning"]

@@ -1,7 +1,20 @@
 ---
 import { waLink } from '../lib/content.js';
+import Icon from './Icon.astro';
 const { settings } = Astro.props;
 const t = settings.text;
+// Each entry becomes an icon button. The label is read by screen readers and shown on hover.
+const connect = [
+  { icon: 'whatsapp', label: t.footerWhatsApp, href: waLink(settings.phone, t.waDefault), external: true },
+  { icon: 'phone', label: settings.phoneDisplay, href: `tel:+${settings.phone}` },
+  { icon: 'email', label: settings.email, href: `mailto:${settings.email}` },
+];
+const follow = [
+  { icon: 'youtube', label: 'YouTube', href: settings.youtube, external: true },
+  { icon: 'linkedin', label: 'LinkedIn', href: settings.linkedin, external: true },
+  { icon: 'community', label: t.footerCommunity, href: settings.community, external: true },
+];
+const groups = [[t.footerConnect, connect], [t.footerFollow, follow]];
 ---
 <footer class="footer">
   <div class="wrap">
@@ -14,26 +27,27 @@ const t = settings.text;
         <h4>{t.footerExplore}</h4>
         <ul>{settings.navigation?.map((l) => <li><a href={l.href}>{l.label}</a></li>)}<li><a href={settings.headerButton.href}>{settings.headerButton.label}</a></li></ul>
       </div>
-      <div>
-        <h4>{t.footerConnect}</h4>
-        <ul>
-          <li><a href={waLink(settings.phone, t.waDefault)} target="_blank" rel="noopener">{t.footerWhatsApp}</a></li>
-          <li><a href={`tel:+${settings.phone}`}>{settings.phoneDisplay}</a></li>
-          <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>{t.footerFollow}</h4>
-        <ul>
-          <li><a href={settings.youtube} target="_blank" rel="noopener">YouTube</a></li>
-          <li><a href={settings.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href={settings.community} target="_blank" rel="noopener">{t.footerCommunity}</a></li>
-        </ul>
-      </div>
+      {groups.map(([title, links]) => (
+        <div>
+          <h4>{title}</h4>
+          <ul class="icons">
+            {links.filter((l) => l.href).map((l) => (
+              <li><a href={l.href} aria-label={l.label} title={l.label} target={l.external ? '_blank' : undefined} rel={l.external ? 'noopener' : undefined}><Icon name={l.icon} /></a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
+    <p class="wordmark" aria-hidden="true">{settings.siteName}</p>
     <div class="legal">
       <span>© {new Date().getFullYear()} {settings.siteName}</span>
       <nav>{settings.legalLinks?.map((l) => <a href={l.href}>{l.label}</a>)}</nav>
     </div>
+    <p class="maker">
+      <span>{t.footerCredit}</span>
+      {t.footerCreditLink
+        ? <a href={t.footerCreditLink} target="_blank" rel="noopener">{t.footerCreditName}</a>
+        : <b>{t.footerCreditName}</b>}
+    </p>
   </div>
 </footer>

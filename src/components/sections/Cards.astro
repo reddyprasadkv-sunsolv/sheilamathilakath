@@ -2,19 +2,44 @@
 import Heading from '../Heading.astro';
 import { waLink } from '../../lib/content.js';
 const { s, settings } = Astro.props;
+const link = (c) => {
+  if (!c.linkLabel) return null;
+  const href = c.waMessage ? waLink(settings.phone, c.waMessage) : c.href;
+  const external = href?.startsWith('http');
+  return { href, target: external ? '_blank' : undefined, rel: external ? 'noopener' : undefined };
+};
 ---
 <section class:list={['section', s.theme]} id={s.anchor}>
   <div class="wrap">
     <Heading {...s} class="head reveal" />
-    <div class="cards">
-      {s.items?.map((c) => (
-        <article class="card reveal">
-          <span class="tag">{c.tag}</span>
-          <h3>{c.title}</h3>
-          <p>{c.text}</p>
-          {c.linkLabel && <a class="more" href={c.waMessage ? waLink(settings.phone, c.waMessage) : c.href} target={c.waMessage || c.href?.startsWith('http') ? '_blank' : undefined} rel={c.waMessage || c.href?.startsWith('http') ? 'noopener' : undefined}>{c.linkLabel}</a>}
-        </article>
-      ))}
-    </div>
+    {s.layout === 'index' ? (
+      <ol class="index">
+        {s.items?.map((c) => {
+          const a = link(c);
+          const Row = a ? 'a' : 'div';
+          return (
+            <li class="reveal">
+              <Row class={a ? undefined : 'row'} {...a}>
+                <span class="num" aria-hidden="true"></span>
+                <div><span class="tag">{c.tag}</span><h3>{c.title}</h3></div>
+                <div class="text"><p>{c.text}</p></div>
+                {a && <span class="go" aria-hidden="true">→</span>}
+              </Row>
+            </li>
+          );
+        })}
+      </ol>
+    ) : (
+      <div class:list={['cards', s.layout === 'tiles' && 'tiles']}>
+        {s.items?.map((c) => (
+          <article class="card reveal">
+            <span class="tag">{c.tag}</span>
+            <h3>{c.title}</h3>
+            <p>{c.text}</p>
+            {c.linkLabel && <a class="more" {...link(c)}>{c.linkLabel}</a>}
+          </article>
+        ))}
+      </div>
+    )}
   </div>
 </section>

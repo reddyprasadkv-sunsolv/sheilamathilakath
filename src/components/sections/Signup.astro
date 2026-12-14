@@ -6,7 +6,7 @@ const formKey = settings.web3formsKey;
 <section class="section sand center" id={s.anchor}>
   <div class="wrap signup">
     <p class="eyebrow">{s.eyebrow}</p>
-    <h2>{s.heading} <em>{s.headingEm}</em></h2>
+    <h2>{s.heading}{' '}<em>{s.headingEm}</em></h2>
     <p class="lead" style="margin:20px auto 32px">{s.lead}</p>
     <form class="form" data-signup={s.listName} data-key={formKey} data-phone={settings.phone}>
       <label>{t.formName}<input name="name" required autocomplete="name" /></label>

@@ -219,7 +219,10 @@
       "breathEndNote": "One breath at a time.",
       "breathTalk": "Talk to Sheila",
       "breathAgain": "Breathe again",
-      "breathMessage": "Hello Sheila, I just took a breath with you and I would like to talk."
+      "breathMessage": "Hello Sheila, I just took a breath with you and I would like to talk.",
+      "footerCredit": "Thoughtfully Designed and Developed by",
+      "footerCreditLink": "https://www.sunsolv.in",
+      "footerCreditName": "Sunsolv Technologies"
     },
     "logo": "/assets/mark.png",
     "heroVideo": "/assets/moon.mp4",
@@ -421,7 +424,7 @@
               "href": "/retreats/"
             },
             {
-              "image": "/assets/flowers-trees.jpg",
+              "image": "/assets/cedar.jpg",
               "kicker": "Body and energy",
               "title": "Healing Experiences",
               "text": "Sound baths, trauma healing, Metaphors of Movement, tarot and regression.",
@@ -469,7 +472,7 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
+          "variant": "minimal",
           "image": "/assets/himalaya.jpg",
           "eyebrow": "For first-time visitors",
           "heading": "You don’t need to know",
@@ -564,7 +567,8 @@
               "linkLabel": "Explore",
               "href": "/free-resources/"
             }
-          ]
+          ],
+          "layout": "tiles"
         },
         {
           "_type": "cta",
@@ -638,7 +642,8 @@
               "linkLabel": "Explore",
               "href": "/healing-experiences/"
             }
-          ]
+          ],
+          "layout": "index"
         },
         {
           "_type": "cta",
@@ -661,8 +666,8 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
-          "image": "/assets/pine-slope.jpg",
+          "variant": "editorial",
+          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
           "eyebrow": "1:1 Deep Coaching",
           "heading": "Go beneath",
           "headingEm": "the surface.",
@@ -845,7 +850,8 @@
               "linkLabel": "Ask about dates",
               "href": "/book-a-discovery-call/?for=Zero%20Repeat"
             }
-          ]
+          ],
+          "layout": "tiles"
         },
         {
           "_type": "community",
@@ -922,7 +928,8 @@
               "linkLabel": "Read about it",
               "href": "#sacred-feminine"
             }
-          ]
+          ],
+          "layout": "tiles"
         },
         {
           "_type": "split",
@@ -1182,7 +1189,8 @@
               "linkLabel": "Book this",
               "href": "/book-a-discovery-call/?for=Past%20Life%20Regression"
             }
-          ]
+          ],
+          "layout": "index"
         },
         {
           "_type": "cta",
@@ -1205,7 +1213,7 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
+          "variant": "minimal",
           "image": "/assets/cedar.jpg",
           "eyebrow": "Shop",
           "heading": "Take a little of this",
@@ -1237,7 +1245,7 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
+          "variant": "editorial",
           "image": "/assets/himalaya.jpg",
           "eyebrow": "Free resources",
           "heading": "Start where you are,",
@@ -1281,7 +1289,8 @@
               "linkLabel": "Join us",
               "href": "https://chat.whatsapp.com/KNLxjOkxvJy3GNh6cqQ8iz"
             }
-          ]
+          ],
+          "layout": "tiles"
         },
         {
           "_type": "meditations",
@@ -1325,7 +1334,7 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
+          "variant": "minimal",
           "image": "/assets/cedar.jpg",
           "eyebrow": "Take the quiz",
           "heading": "Where do you",
@@ -1454,8 +1463,8 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
-          "image": "/assets/himalaya.jpg",
+          "variant": "editorial",
+          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
           "eyebrow": "About",
           "heading": "The work changed,",
           "headingEm": "because I did.",
@@ -1464,7 +1473,7 @@
         {
           "_type": "split",
           "imageSide": "left",
-          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
+          "image": "/assets/himalaya.jpg",
           "imageAlt": "Portrait of Sheila Mathilakath",
           "eyebrow": "Where I am now",
           "heading": "Less advice,",
@@ -1545,7 +1554,7 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
+          "variant": "minimal",
           "image": "/assets/flowers-trees.jpg",
           "eyebrow": "Testimonials & reviews",
           "heading": "In their",
@@ -1593,7 +1602,7 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
+          "variant": "minimal",
           "image": "/assets/cedar.jpg",
           "eyebrow": "Discovery call",
           "heading": "Take your",

@@ -5,7 +5,7 @@ const group = `acc-${s.heading}`;
 ---
 <section class:list={['section', s.theme]} id={s.anchor}>
   <div class="wrap split top">
-    <div class="reveal stack">
+    <div class="reveal stack sticky">
       <Heading {...s} />
       {s.tags?.length > 0 && <ul class="tags">{s.tags?.map((t) => <li>{t}</li>)}</ul>}
     </div>

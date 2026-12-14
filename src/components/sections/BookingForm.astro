@@ -5,13 +5,16 @@ const t = settings.text;
 const formKey = settings.web3formsKey;
 ---
 <section class="section" id="book">
-  <div class="wrap split top">
-    <div class="stack">
+  <div class="wrap book-grid">
+    <div class="contact-panel">
       <p class="eyebrow">{s.eyebrow}</p>
-      <h2>{s.heading} <em>{s.headingEm}</em></h2>
+      <h2>{s.heading}{' '}<em>{s.headingEm}</em></h2>
       <p class="lead">{s.lead}</p>
-      <p><a class="more" href={waLink(settings.phone, t.formWhatsAppMessage)} target="_blank" rel="noopener">{t.formWhatsAppLink}</a></p>
-      <p>{t.formCall} <a href={`tel:+${settings.phone}`}>{settings.phoneDisplay}</a><br />{t.formMail} <a href={`mailto:${settings.email}`}>{settings.email}</a></p>
+      <dl>
+        <div><dt>{t.formCall}</dt><dd><a href={`tel:+${settings.phone}`}>{settings.phoneDisplay}</a></dd></div>
+        <div><dt>{t.formMail}</dt><dd><a href={`mailto:${settings.email}`}>{settings.email}</a></dd></div>
+      </dl>
+      <div class="btns"><a class="btn btn-sun" href={waLink(settings.phone, t.formWhatsAppMessage)} target="_blank" rel="noopener">{t.formWhatsAppLink}</a></div>
     </div>
     <div>
       <form class="form" data-booking data-key={formKey} data-phone={settings.phone}>

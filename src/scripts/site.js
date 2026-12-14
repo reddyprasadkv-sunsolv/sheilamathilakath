@@ -6,11 +6,12 @@ const round = (i) => words.breathRound.replace('{n}', i + 1);
 const header = document.querySelector('.header');
 const bar = header.querySelector('.progress');
 const sunrise = document.querySelector('.sunrise');
-const darkTop = document.querySelector('main > .hero:first-child');
+const darkTop = document.querySelector('main > .hero.on-dark:first-child');
 const onScroll = () => {
-  const solid = scrollY > 40 || !darkTop;
+  const solid = scrollY > 40;
   header.classList.toggle('solid', solid);
-  header.classList.toggle('on-dark', !solid);
+  header.classList.toggle('on-dark', !solid && !!darkTop);
+  if (darkTop && scrollY < innerHeight) darkTop.style.setProperty('--scroll', scrollY);
   const max = document.documentElement.scrollHeight - innerHeight;
   bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
   if (sunrise) {

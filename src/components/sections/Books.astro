@@ -13,15 +13,17 @@ const action = (b, name) => b.razorpayLink ? { label: t.buyRazorpay, href: b.raz
       const a = action(b, name);
       return (
         <article class="book reveal">
-          {b.cover
-            ? <img src={b.cover} alt={`Cover of ${name}`} loading="lazy" />
-            : <div class="cover-art"><img src={settings.logo} alt="" /><span>{name}</span></div>}
+          <div class="stage">
+            {b.cover
+              ? <img src={b.cover} alt={`Cover of ${name}`} loading="lazy" />
+              : <div class="cover-art"><img src={settings.logo} alt="" /><span>{name}</span></div>}
+          </div>
           <div class="stack">
             {b.award && <p class="eyebrow">{b.award}</p>}
             <h2>{b.title} <em>{b.titleEm}</em></h2>
             <p class="lead">{b.subtitle}</p>
             <p>{b.summary}</p>
-            {b.price && <h3>{b.price}</h3>}
+            {b.price && <p class="price-tag">{b.price}</p>}
             <a class="btn btn-sun" href={a.href} target={a.external ? '_blank' : undefined} rel={a.external ? 'noopener' : undefined}>{a.label}</a>
           </div>
         </article>

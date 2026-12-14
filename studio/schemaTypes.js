@@ -30,7 +30,10 @@ const section = (name, title, fields) =>
 
 const sections = [
   section('hero', 'Top banner', [
-    str('variant', 'Size', { options: { list: ['full', 'short'] } }), bool('video', 'Use the moonlit sea video'), media('image', 'Background image'),
+    str('variant', 'Layout', { options: { list: [
+    { title: 'Full screen picture or video', value: 'full' }, { title: 'Shorter picture banner', value: 'short' },
+    { title: 'Words beside a picture', value: 'editorial' }, { title: 'Words only', value: 'minimal' },
+  ] } }), bool('video', 'Use the moonlit sea video'), media('image', 'Background image'),
     str('notice', 'Notice badge'), ...heading, text('lead', 'Introduction'), list('buttons', 'Buttons', 'button'),
   ]),
   section('dawn', 'Sunrise quote', [text('text', 'Quote')]),
@@ -43,7 +46,9 @@ const sections = [
   section('pathCards', 'Large image cards', [theme, anchor, ...heading, list('cards', 'Cards', 'pathCard')]),
   section('imageBand', 'Full-width photo', [media('image', 'Photo'), str('imageAlt', 'Photo description'), str('heading', 'Heading'), text('text', 'Text'), one('button', 'Button', 'button')]),
   section('testimonialsBlock', 'Testimonials', [theme, ...heading]),
-  section('cards', 'Cards', [theme, anchor, ...heading, text('lead', 'Introduction'), list('items', 'Cards', 'cardItem')]),
+  section('cards', 'Cards', [theme, str('layout', 'Layout', { options: { list: [
+    { title: 'Card grid', value: 'grid' }, { title: 'Large two-column tiles', value: 'tiles' }, { title: 'Numbered contents list', value: 'index' },
+  ] } }), anchor, ...heading, text('lead', 'Introduction'), list('items', 'Cards', 'cardItem')]),
   section('timeline', 'Timeline / steps', [theme, anchor, ...heading, text('lead', 'Introduction'), list('items', 'Steps', 'timelineItem')]),
   section('tagColumns', 'Two columns of tags', [theme, list('columns', 'Columns', 'tagColumn')]),
   section('tagCloud', 'Tag cloud', [theme, ...heading, strings('tags', 'Tags')]),

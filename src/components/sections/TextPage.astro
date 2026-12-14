@@ -1,9 +1,17 @@
 ---
 const { s } = Astro.props;
+// Paragraphs beginning "## " are headings; they also build the contents list.
+const slug = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const headings = (s.paragraphs || []).filter((p) => p.startsWith('## ')).map((p) => p.slice(3));
 ---
 <section class="section textpage">
-  <div class="wrap prose">
-    <h1 style="font-size:clamp(40px,6vw,72px)">{s.heading} <em>{s.headingEm}</em></h1>
-    {s.paragraphs?.map((p) => p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>)}
+  <div class="wrap">
+    <h1>{s.heading}{' '}<em>{s.headingEm}</em></h1>
+    <div class:list={[headings.length > 1 && 'legal-grid']}>
+      {headings.length > 1 && <ul class="toc">{headings.map((h) => <li><a href={`#${slug(h)}`}>{h}</a></li>)}</ul>}
+      <div class="prose plain">
+        {s.paragraphs?.map((p) => p.startsWith('## ') ? <h2 id={slug(p.slice(3))}>{p.slice(3)}</h2> : <p>{p}</p>)}
+      </div>
+    </div>
   </div>
 </section>
