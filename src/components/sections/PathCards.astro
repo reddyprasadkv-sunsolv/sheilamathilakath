@@ -1,0 +1,20 @@
+---
+import Heading from '../Heading.astro';
+const { s } = Astro.props;
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap">
+    <Heading {...s} class="head reveal" />
+    <div class="paths">
+      {s.cards?.map((c) => (
+        <a class="path reveal" href={c.href}>
+          <img src={c.image} alt="" />
+          <small>{c.kicker}</small>
+          <h3>{c.title}</h3>
+          <p>{c.text}</p>
+          <span class="more">{c.linkLabel}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,18 @@
+---
+import Heading from '../Heading.astro';
+const { s } = Astro.props;
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap">
+    <Heading {...s} class="head reveal" />
+    <div class="cards">
+      {s.items?.map((m) => (
+        <article class="card reveal">
+          <h3>{m.title}</h3>
+          <p>{m.note}</p>
+          {m.audio && <audio controls preload="none" src={m.audio}></audio>}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

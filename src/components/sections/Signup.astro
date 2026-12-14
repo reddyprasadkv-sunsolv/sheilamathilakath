@@ -1,0 +1,21 @@
+---
+const { s, settings } = Astro.props;
+const t = settings.text;
+const formKey = settings.web3formsKey;
+---
+<section class="section sand center" id={s.anchor}>
+  <div class="wrap signup">
+    <p class="eyebrow">{s.eyebrow}</p>
+    <h2>{s.heading} <em>{s.headingEm}</em></h2>
+    <p class="lead" style="margin:20px auto 32px">{s.lead}</p>
+    <form class="form" data-signup={s.listName} data-key={formKey} data-phone={settings.phone}>
+      <label>{t.formName}<input name="name" required autocomplete="name" /></label>
+      <label>{t.formEmail}<input name="email" type="email" required autocomplete="email" /></label>
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <div class="full">
+        <button class="btn btn-sun" type="submit">{formKey ? t.signupSubmit : t.signupSubmitWhatsApp}</button>
+        <p class="small" role="status" data-status style="margin-top:12px">{t.signupPrivacy} <a href="/privacy-policy/"><u>{t.privacyLink}</u></a>.</p>
+      </div>
+    </form>
+  </div>
+</section>

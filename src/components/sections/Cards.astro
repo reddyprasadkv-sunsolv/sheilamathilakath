@@ -1,0 +1,20 @@
+---
+import Heading from '../Heading.astro';
+import { waLink } from '../../lib/content.js';
+const { s, settings } = Astro.props;
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap">
+    <Heading {...s} class="head reveal" />
+    <div class="cards">
+      {s.items?.map((c) => (
+        <article class="card reveal">
+          <span class="tag">{c.tag}</span>
+          <h3>{c.title}</h3>
+          <p>{c.text}</p>
+          {c.linkLabel && <a class="more" href={c.waMessage ? waLink(settings.phone, c.waMessage) : c.href} target={c.waMessage || c.href?.startsWith('http') ? '_blank' : undefined} rel={c.waMessage || c.href?.startsWith('http') ? 'noopener' : undefined}>{c.linkLabel}</a>}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

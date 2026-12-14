@@ -1,0 +1,9 @@
+---
+const { eyebrow, heading, headingEm, lead, level = 'h2', class: cls = '' } = Astro.props;
+const Tag = level;
+---
+<div class={cls}>
+  {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+  {heading && <Tag>{heading} {headingEm && <em>{headingEm}</em>}</Tag>}
+  {lead && <p class="lead">{lead}</p>}
+</div>

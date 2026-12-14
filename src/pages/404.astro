@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { getContent } from '../lib/content.js';
+const { settings } = await getContent();
+---
+<Base title={`Page not found — ${settings.siteName}`} description="This page could not be found." settings={settings} noindex>
+  <section class="section textpage center">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <h1 style="font-size:clamp(40px,6vw,72px)">{settings.text.notFoundHeading} <em>{settings.text.notFoundHighlight}</em></h1>
+      <div class="btns"><a class="btn btn-sun" href="/">{settings.text.notFoundButton}</a></div>
+    </div>
+  </section>
+</Base>

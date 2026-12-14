@@ -1,0 +1,12 @@
+---
+import Button from '../Button.astro';
+const { s, settings } = Astro.props;
+---
+<section class="band">
+  <img src={s.image} alt={s.imageAlt} loading="lazy" />
+  <div class="wrap reveal">
+    <h2>{s.heading}</h2>
+    {s.text && <p>{s.text}</p>}
+    {s.button && <div class="btns on-dark"><Button button={s.button} phone={settings.phone} /></div>}
+  </div>
+</section>

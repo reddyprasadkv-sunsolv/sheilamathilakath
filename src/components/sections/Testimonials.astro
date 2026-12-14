@@ -1,0 +1,12 @@
+---
+import Heading from '../Heading.astro';
+const { s, content } = Astro.props;
+---
+<section class:list={['section', s.theme]}>
+  <div class="wrap">
+    <Heading {...s} class="head center reveal" />
+    <div class="quotes">
+      {content.testimonials.map((t) => <figure class="quote reveal"><blockquote>{t.quote}</blockquote><figcaption><cite>{t.name}</cite></figcaption></figure>)}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,4 @@
+---
+const { s } = Astro.props;
+---
+<div class="wrap"><div class="stats reveal">{s.items?.map((i) => <div><b>{i.value}</b><span>{i.label}</span></div>)}</div></div>

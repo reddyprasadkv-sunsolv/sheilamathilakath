@@ -1,0 +1,10 @@
+---
+import Heading from '../Heading.astro';
+const { s } = Astro.props;
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap split top">
+    <Heading {...s} class="head reveal" />
+    <ol class="timeline">{s.items?.map((i) => <li class="reveal"><h3>{i.title}</h3><p>{i.text}</p></li>)}</ol>
+  </div>
+</section>

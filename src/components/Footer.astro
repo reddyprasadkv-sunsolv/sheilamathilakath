@@ -1,0 +1,39 @@
+---
+import { waLink } from '../lib/content.js';
+const { settings } = Astro.props;
+const t = settings.text;
+---
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><img src={settings.logo} alt="" /><span><b>{settings.siteName}</b><small>{settings.brandNote}</small></span></a>
+        <p class="tagline">{settings.footerTagline}</p>
+      </div>
+      <div>
+        <h4>{t.footerExplore}</h4>
+        <ul>{settings.navigation?.map((l) => <li><a href={l.href}>{l.label}</a></li>)}<li><a href={settings.headerButton.href}>{settings.headerButton.label}</a></li></ul>
+      </div>
+      <div>
+        <h4>{t.footerConnect}</h4>
+        <ul>
+          <li><a href={waLink(settings.phone, t.waDefault)} target="_blank" rel="noopener">{t.footerWhatsApp}</a></li>
+          <li><a href={`tel:+${settings.phone}`}>{settings.phoneDisplay}</a></li>
+          <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>{t.footerFollow}</h4>
+        <ul>
+          <li><a href={settings.youtube} target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href={settings.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href={settings.community} target="_blank" rel="noopener">{t.footerCommunity}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© {new Date().getFullYear()} {settings.siteName}</span>
+      <nav>{settings.legalLinks?.map((l) => <a href={l.href}>{l.label}</a>)}</nav>
+    </div>
+  </div>
+</footer>

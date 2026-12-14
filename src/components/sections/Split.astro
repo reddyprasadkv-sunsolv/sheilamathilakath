@@ -1,0 +1,19 @@
+---
+import Button from '../Button.astro';
+const { s, settings } = Astro.props;
+const imageFirst = s.imageSide !== 'right';
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap split">
+    {imageFirst && <div class="arch reveal"><img src={s.image} alt={s.imageAlt} loading="lazy" /></div>}
+    <div class="stack reveal">
+      {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+      <h2>{s.heading} <em>{s.headingEm}</em></h2>
+      {s.lead && <p class="lead">{s.lead}</p>}
+      {s.paragraphs?.map((p) => <p>{p}</p>)}
+      {s.textLink && <p><a class="more" href={s.textLink.href}>{s.textLink.label}</a></p>}
+      {s.button && <div><Button button={s.button} phone={settings.phone} /></div>}
+    </div>
+    {!imageFirst && <div class="arch reveal"><img src={s.image} alt={s.imageAlt} loading="lazy" /></div>}
+  </div>
+</section>

@@ -1,0 +1,26 @@
+---
+const { s, settings } = Astro.props;
+const t = settings.text;
+---
+<section class="section">
+  <div class="wrap">
+    <div class="quiz" data-quiz>
+      {s.questions?.map((q, i) => (
+        <div class="fade" data-step hidden={i !== 0}>
+          <p class="count">{t.quizCount.replace('{n}', i + 1).replace('{total}', s.questions.length)}</p>
+          <h3>{q.question}</h3>
+          <div class="options">{q.answers?.map((a) => <button type="button" class="option" data-result={a.result}>{a.label}</button>)}</div>
+        </div>
+      ))}
+      {s.results?.map((r) => (
+        <div class="result fade" data-outcome={r.key} hidden tabindex="-1">
+          <p class="eyebrow">{t.quizResultLabel}</p>
+          <h2>{r.title}</h2>
+          <p class="lead" style="margin:0 auto">{r.text}</p>
+          <div class="btns"><a class="btn btn-sun" href={r.href}>{r.linkLabel}</a><button type="button" class="btn btn-line" data-restart>{t.quizRestart}</button></div>
+        </div>
+      ))}
+      <noscript><p>Please turn on JavaScript to take the quiz, or <a href="/start-here/"><u>start here</u></a>.</p></noscript>
+    </div>
+  </div>
+</section>

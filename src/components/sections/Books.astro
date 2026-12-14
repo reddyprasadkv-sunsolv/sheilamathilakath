@@ -1,0 +1,32 @@
+---
+const { s, content, settings } = Astro.props;
+const t = settings.text;
+// Razorpay link first, then an outside shop link, otherwise ask to order.
+const action = (b, name) => b.razorpayLink ? { label: t.buyRazorpay, href: b.razorpayLink, external: true }
+  : b.buyLink ? { label: t.buyLink, href: b.buyLink, external: true }
+  : { label: t.askToOrder, href: `/book-a-discovery-call/?for=${encodeURIComponent(name)}` };
+---
+<section class="section">
+  <div class="wrap">
+    {content.books.map((b) => {
+      const name = `${b.title} ${b.titleEm ?? ''}`.trim();
+      const a = action(b, name);
+      return (
+        <article class="book reveal">
+          {b.cover
+            ? <img src={b.cover} alt={`Cover of ${name}`} loading="lazy" />
+            : <div class="cover-art"><img src={settings.logo} alt="" /><span>{name}</span></div>}
+          <div class="stack">
+            {b.award && <p class="eyebrow">{b.award}</p>}
+            <h2>{b.title} <em>{b.titleEm}</em></h2>
+            <p class="lead">{b.subtitle}</p>
+            <p>{b.summary}</p>
+            {b.price && <h3>{b.price}</h3>}
+            <a class="btn btn-sun" href={a.href} target={a.external ? '_blank' : undefined} rel={a.external ? 'noopener' : undefined}>{a.label}</a>
+          </div>
+        </article>
+      );
+    })}
+    {s.note && <p class="center lead reveal" style="margin:var(--gap) auto 0">{s.note}</p>}
+  </div>
+</section>

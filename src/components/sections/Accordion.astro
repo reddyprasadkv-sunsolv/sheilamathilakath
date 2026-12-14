@@ -1,0 +1,21 @@
+---
+import Heading from '../Heading.astro';
+const { s, settings } = Astro.props;
+const group = `acc-${s.heading}`;
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap split top">
+    <div class="reveal stack">
+      <Heading {...s} />
+      {s.tags?.length > 0 && <ul class="tags">{s.tags?.map((t) => <li>{t}</li>)}</ul>}
+    </div>
+    <div class:list={['rows', 'reveal', s.isFaq && 'small']}>
+      {s.items?.map((i, n) => (
+        <details name={group} open={s.openFirst && n === 0}>
+          <summary>{i.title}</summary>
+          <div class="body">{i.text}{i.bookingName && <><br /><a class="more" href={`/book-a-discovery-call/?for=${encodeURIComponent(i.bookingName)}`}>{settings.text.bookThis}</a></>}</div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+---
+import Heading from '../Heading.astro';
+import { waLink } from '../../lib/content.js';
+const { s, settings } = Astro.props;
+const t = settings.text;
+---
+<section class="section center" id={s.anchor} style="padding-top:40px">
+  <div class="wrap" data-finder>
+    <Heading {...s} class="head reveal" />
+    <div class="chips" role="tablist" aria-label="How are you feeling?">
+      {s.items?.map((it, i) => <button type="button" class="chip" role="tab" aria-selected={i === 0 ? 'true' : 'false'}>{it.label}</button>)}
+    </div>
+    {s.items?.map((it, i) => (
+      <div class="answer fade" role="tabpanel" hidden={i !== 0}>
+        <div><q>{it.quote}</q><p class="sig">{t.finderSignature}</p></div>
+        <aside>
+          <p class="eyebrow">{t.finderEyebrow}</p>
+          <h3>{it.service}</h3>
+          <ul>{it.points?.map((p) => <li>{p}</li>)}</ul>
+          <a class="btn btn-sun" href={waLink(settings.phone, t.finderMessage.replace('{service}', it.service))} target="_blank" rel="noopener">{t.finderButton}</a>
+          <p style="margin-top:18px"><a class="more" href={it.link}>{t.finderMore}</a></p>
+        </aside>
+      </div>
+    ))}
+  </div>
+</section>

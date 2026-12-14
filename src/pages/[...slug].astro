@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Sections from '../components/Sections.astro';
+import { getContent } from '../lib/content.js';
+import { pageSchema } from '../lib/schema.js';
+
+export async function getStaticPaths() {
+  const content = await getContent();
+  return content.pages.map((page) => ({
+    params: { slug: page.slug === 'home' ? undefined : page.slug },
+  }));
+}
+// Read content here, not in getStaticPaths: the dev server caches those results,
+// so changes published in the CMS would not show on refresh.
+const content = await getContent();
+const page = content.pages.find((p) => p.slug === (Astro.params.slug ?? 'home'));
+if (!page) return new Response(null, { status: 404 });
+---
+<Base title={page.title} description={page.description} settings={content.settings} schema={pageSchema(page, content)} noindex={page.noindex} image={page.shareImage}>
+  <Sections sections={page.sections} content={content} />
+</Base>

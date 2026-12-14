@@ -1,0 +1,1713 @@
+{
+  "settings": {
+    "siteName": "Sheila Mathilakath",
+    "tagline": "where inner growth begins",
+    "footerTagline": "Where inner growth begins.",
+    "brandNote": "Lumiere24",
+    "siteUrl": "https://www.sheilamathilakath.com",
+    "description": "Deep 1:1 coaching, group programs, retreats and healing experiences with Sheila Mathilakath. Book a discovery call.",
+    "shareImage": "/assets/moon-poster.jpg",
+    "phone": "919866577339",
+    "phoneDisplay": "+91 98665 77339",
+    "email": "sheila@lumiere24.com",
+    "youtube": "https://www.youtube.com/@SheilaMathilakath27",
+    "linkedin": "https://www.linkedin.com/in/sheila-mathilakath",
+    "community": "https://chat.whatsapp.com/KNLxjOkxvJy3GNh6cqQ8iz",
+    "navigation": [
+      {
+        "label": "Start Here",
+        "href": "/start-here/"
+      },
+      {
+        "label": "Work With Me",
+        "href": "/work-with-me/",
+        "children": [
+          {
+            "label": "1:1 Deep Coaching",
+            "href": "/one-to-one-coaching/",
+            "note": "Private, in-depth work"
+          },
+          {
+            "label": "SEEN",
+            "href": "/seen/",
+            "note": "Details coming soon"
+          },
+          {
+            "label": "Group Programs",
+            "href": "/group-programs/",
+            "note": "Four journeys in company"
+          },
+          {
+            "label": "Retreats",
+            "href": "/retreats/",
+            "note": "I Complete Me · Sacred Feminine"
+          },
+          {
+            "label": "Healing Experiences",
+            "href": "/healing-experiences/",
+            "note": "Sound, trauma, tarot and more"
+          }
+        ]
+      },
+      {
+        "label": "Shop",
+        "href": "/shop/"
+      },
+      {
+        "label": "Free Resources",
+        "href": "/free-resources/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Testimonials & Reviews",
+        "href": "/testimonials/"
+      }
+    ],
+    "headerButton": {
+      "label": "Book a Discovery Call",
+      "href": "/book-a-discovery-call/"
+    },
+    "legalLinks": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy/"
+      },
+      {
+        "label": "Terms & Conditions",
+        "href": "/terms/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund-policy/"
+      }
+    ],
+    "bookingOptions": [
+      {
+        "name": "Free discovery call",
+        "razorpayLink": "",
+        "note": "Free"
+      },
+      {
+        "name": "1:1 Deep Coaching",
+        "razorpayLink": ""
+      },
+      {
+        "name": "SEEN",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Steps to Self Love",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Abundance Reset",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Wounds to Wisdom",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Zero Repeat",
+        "razorpayLink": ""
+      },
+      {
+        "name": "I Complete Me Retreat (waitlist)",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Sacred Feminine Retreat (waitlist)",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Sound Bath",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Metaphors of Movement",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Trauma Healing",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Tarot Reading",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Past Life Regression",
+        "razorpayLink": ""
+      },
+      {
+        "name": "I Complete Me (book)",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Big Book of Clichés",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Morning Whispers",
+        "razorpayLink": ""
+      },
+      {
+        "name": "Power Cards",
+        "razorpayLink": ""
+      }
+    ],
+    "text": {
+      "waDefault": "Hello Sheila, I have a query.",
+      "footerExplore": "Explore",
+      "footerConnect": "Connect",
+      "footerFollow": "Follow",
+      "footerWhatsApp": "WhatsApp",
+      "footerCommunity": "WhatsApp community",
+      "notFoundHeading": "This path ends",
+      "notFoundHighlight": "here.",
+      "notFoundButton": "Back to the beginning",
+      "finderSignature": "— Sheila",
+      "finderEyebrow": "Start here",
+      "finderButton": "Talk to Sheila",
+      "finderMore": "Learn more",
+      "finderMessage": "Hello Sheila, I would like to know more about {service}.",
+      "bookThis": "Book this",
+      "investment": "Investment",
+      "payRazorpay": "Pay with Razorpay",
+      "buyRazorpay": "Buy with Razorpay",
+      "buyLink": "Get your copy",
+      "askToOrder": "Ask to order",
+      "formName": "Your name",
+      "formEmail": "Email",
+      "formPhone": "Phone / WhatsApp",
+      "formDate": "Preferred date (optional)",
+      "formInterest": "I'm interested in",
+      "formMessage": "Anything you'd like Sheila to know?",
+      "formSubmit": "Send booking request",
+      "formSubmitWhatsApp": "Send on WhatsApp",
+      "formWhatsAppLink": "Book on WhatsApp instead",
+      "formWhatsAppMessage": "Hello Sheila, I would like to book a discovery call.",
+      "formCall": "Call",
+      "formMail": "Email",
+      "formPrivacy": "Your details are used only to reply to you. See our",
+      "signupPrivacy": "We use this only to send these updates. See our",
+      "privacyLink": "privacy policy",
+      "signupSubmit": "Sign up for updates",
+      "signupSubmitWhatsApp": "Sign up on WhatsApp",
+      "thanks": "Thank you.",
+      "sent": "Your request is on its way. Sheila will be in touch soon.",
+      "sentWhatsApp": "WhatsApp has opened with your details. Press send there to reach Sheila.",
+      "signupSent": "Thank you. You are on the list.",
+      "signupWhatsApp": "WhatsApp has opened. Press send there to finish signing up.",
+      "sending": "Sending…",
+      "sendError": "That did not send. Please try again, or message us on WhatsApp.",
+      "payNow": "Pay now with Razorpay",
+      "quizCount": "Question {n} of {total}",
+      "quizResultLabel": "Your starting point",
+      "quizRestart": "Start again",
+      "breathClose": "Close ✕",
+      "breathStart": "Pause.",
+      "breathStartNote": "Let your shoulders drop.",
+      "breathIn": "Breathe in",
+      "breathHold": "Hold",
+      "breathOut": "Breathe out",
+      "breathRound": "Round {n} of 3",
+      "breathEnd": "That's where it begins.",
+      "breathEndNote": "One breath at a time.",
+      "breathTalk": "Talk to Sheila",
+      "breathAgain": "Breathe again",
+      "breathMessage": "Hello Sheila, I just took a breath with you and I would like to talk."
+    },
+    "logo": "/assets/mark.png",
+    "heroVideo": "/assets/moon.mp4",
+    "heroPoster": "/assets/moon-poster.jpg",
+    "web3formsKey": "",
+    "gaId": "",
+    "googleVerification": ""
+  },
+  "testimonials": [
+    {
+      "quote": "I met myself – after a long time. I realized that I create my reality.",
+      "name": "Vidhya Vinay",
+      "order": 1
+    },
+    {
+      "quote": "This retreat made me realize that I can create wonders if I believe in myself.",
+      "name": "Queeni Soares",
+      "order": 2
+    },
+    {
+      "quote": "I love the way you infuse humour into even the most serious subjects. It changed my entire approach.",
+      "name": "Latha Sriram",
+      "order": 3
+    }
+  ],
+  "books": [
+    {
+      "title": "I Complete",
+      "titleEm": "Me",
+      "order": 1,
+      "award": "Nominated, Author Academy Awards",
+      "subtitle": "A journey to finding your missing pieces.",
+      "summary": "If you've spent your life searching for the right partner, body, friends or place to live, this one's for you. There's no overnight transformation, but do the tasks and you'll love the person you're becoming.",
+      "cover": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/GqZdDicm.jpg",
+      "buyLink": "https://amzn.eu/d/a8O4FV1",
+      "price": "",
+      "razorpayLink": ""
+    },
+    {
+      "title": "Big Book of",
+      "titleEm": "Clichés",
+      "order": 2,
+      "award": "Gurucool Book of the Year 2024",
+      "subtitle": "The printed home of my reels and shorts.",
+      "summary": "Whether you're looking for inspiration, comfort on a hard day or a simple daily message, let this be your guiding light.",
+      "cover": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/TfP4Fbigbooks2.jpg",
+      "buyLink": "https://amzn.to/3QaRAGC",
+      "price": "",
+      "razorpayLink": ""
+    },
+    {
+      "title": "Morning",
+      "titleEm": "Whispers",
+      "order": 3,
+      "award": "Notes & Thoughts",
+      "subtitle": "A few quiet words to begin the day.",
+      "summary": "Short notes to read slowly, one morning at a time.",
+      "cover": "",
+      "buyLink": "",
+      "price": "",
+      "razorpayLink": ""
+    },
+    {
+      "title": "Power",
+      "titleEm": "Cards",
+      "order": 4,
+      "award": "Card deck",
+      "subtitle": "Draw one when you need a nudge.",
+      "summary": "A deck to keep close for moments of doubt, decision or beginning again.",
+      "cover": "",
+      "buyLink": "",
+      "price": "",
+      "razorpayLink": ""
+    }
+  ],
+  "courses": [],
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Sheila Mathilakath — Deep Coaching, Retreats & Healing | Where inner growth begins",
+      "description": "Deep 1:1 coaching, group programs, retreats and healing experiences with Sheila Mathilakath. Book a discovery call.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "full",
+          "video": true,
+          "eyebrow": "Life Coach · Healer · Author",
+          "heading": "Where inner growth",
+          "headingEm": "begins.",
+          "lead": "You can feel the gap between who you are and who you want to be. I'm Sheila, and I help you build the bridge.",
+          "buttons": [
+            {
+              "label": "Start here",
+              "href": "/start-here/",
+              "style": "sun"
+            },
+            {
+              "label": "◯ Take one breath with me",
+              "breathe": true,
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "_type": "dawn",
+          "text": "Everyone deserves the life they dream of. All they need is a push."
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "If you’re here, there’s a reason",
+          "heading": "Does this feel",
+          "headingEm": "familiar?",
+          "lead": "",
+          "items": [
+            {
+              "tag": "Unseen",
+              "title": "You give so much",
+              "text": "And still feel no one really notices you.",
+              "linkLabel": "Start here",
+              "href": "/start-here/"
+            },
+            {
+              "tag": "Stuck",
+              "title": "You know something must change",
+              "text": "But you can’t seem to move.",
+              "linkLabel": "Start here",
+              "href": "/start-here/"
+            },
+            {
+              "tag": "Repeating",
+              "title": "The same story, again",
+              "text": "New people, new places, the same pattern.",
+              "linkLabel": "Start here",
+              "href": "/start-here/"
+            }
+          ]
+        },
+        {
+          "_type": "stats",
+          "items": [
+            {
+              "value": "30+",
+              "label": "years in brand strategy, business and people"
+            },
+            {
+              "value": "1000s",
+              "label": "of women helped to regain self-worth"
+            },
+            {
+              "value": "3",
+              "label": "books and a deck of Power Cards"
+            },
+            {
+              "value": "5",
+              "label": "healing experiences, offered with care"
+            }
+          ]
+        },
+        {
+          "_type": "split",
+          "imageSide": "left",
+          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
+          "imageAlt": "Sheila Mathilakath in an orange jacket, arms crossed, smiling",
+          "eyebrow": "Meet Sheila",
+          "heading": "Tough love,",
+          "headingEm": "held gently.",
+          "lead": "After twenty years in advertising and a few businesses of my own, I found the work I was meant for: helping people live with awareness and create with consciousness.",
+          "paragraphs": [
+            "I say it as I see it. We laugh, we get honest, and you leave with a clear next step and the tools to take it. Spirituality, for me, belongs in everyday life."
+          ],
+          "textLink": {
+            "label": "Read my story",
+            "href": "/about/"
+          }
+        },
+        {
+          "_type": "pathCards",
+          "theme": "sand",
+          "eyebrow": "Ways to work together",
+          "heading": "Choose your",
+          "headingEm": "depth.",
+          "cards": [
+            {
+              "image": "/assets/bloom.jpg",
+              "kicker": "One on one",
+              "title": "1:1 Deep Coaching",
+              "text": "Private, in-depth work on what keeps repeating, at your pace.",
+              "linkLabel": "Go deeper",
+              "href": "/one-to-one-coaching/"
+            },
+            {
+              "image": "/assets/himalaya.jpg",
+              "kicker": "Away from the noise",
+              "title": "Retreats",
+              "text": "I Complete Me and Sacred Feminine: days to rest, heal and reconnect.",
+              "linkLabel": "See retreats",
+              "href": "/retreats/"
+            },
+            {
+              "image": "/assets/flowers-trees.jpg",
+              "kicker": "Body and energy",
+              "title": "Healing Experiences",
+              "text": "Sound baths, trauma healing, Metaphors of Movement, tarot and regression.",
+              "linkLabel": "Explore",
+              "href": "/healing-experiences/"
+            }
+          ]
+        },
+        {
+          "_type": "imageBand",
+          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/cC6mfslider1.jpg",
+          "imageAlt": "Women laughing together during one of Sheila's sessions",
+          "heading": "Learning can be this much fun.",
+          "text": "Find your tribe: live sessions, honest conversations and a non-judgemental space with people who get it.",
+          "button": {
+            "label": "Join the WhatsApp community",
+            "href": "https://chat.whatsapp.com/KNLxjOkxvJy3GNh6cqQ8iz",
+            "style": "line"
+          }
+        },
+        {
+          "_type": "testimonialsBlock",
+          "eyebrow": "In their words",
+          "heading": "What changes",
+          "headingEm": "inside."
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "Your first step",
+          "heading": "Old ways won’t open",
+          "headingEm": "new doors.",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "start-here",
+      "title": "Start Here — Sheila Mathilakath",
+      "description": "New here and not sure what you need? If you feel unseen, stuck or caught repeating patterns, begin here.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/himalaya.jpg",
+          "eyebrow": "For first-time visitors",
+          "heading": "You don’t need to know",
+          "headingEm": "what you need.",
+          "lead": "Feeling unseen, stuck, or living the same story again? Begin here."
+        },
+        {
+          "_type": "finder",
+          "anchor": "finder",
+          "eyebrow": "No need to know what you need",
+          "heading": "How did you",
+          "headingEm": "arrive today?",
+          "lead": "Choose the one that sounds most like you.",
+          "items": [
+            {
+              "label": "I feel unseen",
+              "quote": "You’ve been holding everyone else for so long. It’s your turn to be seen, starting with how you see yourself.",
+              "service": "SEEN",
+              "points": [
+                "A space to be heard",
+                "No performing, no fixing",
+                "Details coming soon"
+              ],
+              "link": "/seen/"
+            },
+            {
+              "label": "I feel stuck",
+              "quote": "Stuck doesn’t mean you’ve failed. It usually means something underneath is asking for attention.",
+              "service": "1:1 Deep Coaching",
+              "points": [
+                "Private and in-depth",
+                "Find what is really holding you",
+                "Practical next steps"
+              ],
+              "link": "/one-to-one-coaching/"
+            },
+            {
+              "label": "I keep repeating the same patterns",
+              "quote": "A pattern is not who you are. Once you can see it, you can choose something else.",
+              "service": "Zero Repeat",
+              "points": [
+                "A group program",
+                "See the loop you are in",
+                "Practise a new response"
+              ],
+              "link": "/group-programs/"
+            }
+          ]
+        },
+        {
+          "_type": "timeline",
+          "theme": "sand",
+          "eyebrow": "What happens next",
+          "heading": "One step,",
+          "headingEm": "then the next.",
+          "lead": "You don’t have to have it figured out.",
+          "items": [
+            {
+              "title": "Notice",
+              "text": "Pick the feeling that fits. That is enough to begin."
+            },
+            {
+              "title": "Talk",
+              "text": "Book a discovery call. Tell me what’s going on, in your own words."
+            },
+            {
+              "title": "Choose",
+              "text": "Together we see what suits you: one to one, a group, a retreat or a healing session."
+            }
+          ]
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "Not sure yet?",
+          "heading": "Two gentle ways",
+          "headingEm": "to begin.",
+          "lead": "",
+          "items": [
+            {
+              "tag": "2 minutes",
+              "title": "Take the quiz",
+              "text": "Answer a few questions and see where to start.",
+              "linkLabel": "Take the quiz",
+              "href": "/quiz/"
+            },
+            {
+              "tag": "Free",
+              "title": "Free resources",
+              "text": "Videos, meditations and a community to sit in quietly.",
+              "linkLabel": "Explore",
+              "href": "/free-resources/"
+            }
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Ready to say it",
+          "headingEm": "out loud?",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "work-with-me",
+      "title": "Work With Me — Sheila Mathilakath",
+      "description": "1:1 deep coaching, SEEN, group programs, retreats and healing experiences with Sheila Mathilakath.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/pine-slope.jpg",
+          "eyebrow": "Work with me",
+          "heading": "There is more than one",
+          "headingEm": "way in.",
+          "lead": "Choose the depth that feels right. You can always move from one to another."
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "Offerings",
+          "heading": "Find your",
+          "headingEm": "kind of space.",
+          "lead": "",
+          "items": [
+            {
+              "tag": "Private",
+              "title": "1:1 Deep Coaching",
+              "text": "Focused, in-depth work, just you and me.",
+              "linkLabel": "Learn more",
+              "href": "/one-to-one-coaching/"
+            },
+            {
+              "tag": "Coming soon",
+              "title": "SEEN",
+              "text": "Something new is taking shape.",
+              "linkLabel": "Hear first",
+              "href": "/seen/"
+            },
+            {
+              "tag": "Together",
+              "title": "Group Programs",
+              "text": "Steps to Self Love, Abundance Reset, Wounds to Wisdom, Zero Repeat.",
+              "linkLabel": "See programs",
+              "href": "/group-programs/"
+            },
+            {
+              "tag": "Immersive",
+              "title": "Retreats",
+              "text": "I Complete Me and Sacred Feminine.",
+              "linkLabel": "See retreats",
+              "href": "/retreats/"
+            },
+            {
+              "tag": "Sessions",
+              "title": "Healing Experiences",
+              "text": "Sound, movement, trauma, tarot and regression work.",
+              "linkLabel": "Explore",
+              "href": "/healing-experiences/"
+            }
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Not sure which",
+          "headingEm": "fits?",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "one-to-one-coaching",
+      "title": "1:1 Deep Coaching — Sheila Mathilakath",
+      "description": "Private, in-depth coaching with Sheila Mathilakath for patterns, relationships, money, anxiety and old pain.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/pine-slope.jpg",
+          "eyebrow": "1:1 Deep Coaching",
+          "heading": "Go beneath",
+          "headingEm": "the surface.",
+          "lead": "Private work for when surface fixes have stopped working.",
+          "buttons": [
+            {
+              "label": "Book a Discovery Call",
+              "href": "/book-a-discovery-call/?for=1:1%20Deep%20Coaching",
+              "style": "sun"
+            }
+          ]
+        },
+        {
+          "_type": "split",
+          "imageSide": "right",
+          "image": "/assets/bloom.jpg",
+          "imageAlt": "Dahlias in bloom against a stone wall",
+          "eyebrow": "What it is",
+          "heading": "Your story,",
+          "headingEm": "your pace.",
+          "lead": "We listen to the words you use, because they show where you are stuck.",
+          "paragraphs": [
+            "I draw on NLP-K, Metaphors of Movement, breathwork, somatic and shadow work, choosing only what will actually help you.",
+            "Expect honesty, warmth and a fair bit of laughter."
+          ]
+        },
+        {
+          "_type": "accordion",
+          "openFirst": true,
+          "eyebrow": "What we can work on",
+          "heading": "Bring it",
+          "headingEm": "as it is.",
+          "lead": "You do not need to arrive with a neat problem.",
+          "items": [
+            {
+              "title": "Patterns that keep repeating",
+              "text": "The same arguments, choices or endings. We find what drives them."
+            },
+            {
+              "title": "Relationships",
+              "text": "Deepen connection, improve communication or find your way through a painful situation. LGBTQAI+ friendly."
+            },
+            {
+              "title": "Money and self-worth",
+              "text": "Limiting beliefs and self-sabotage around money, work and what you deserve."
+            },
+            {
+              "title": "Anxiety and overwhelm",
+              "text": "Overthinking, sleeplessness and a mind that will not switch off."
+            },
+            {
+              "title": "Old pain",
+              "text": "Long-held anger, grief or trauma, released gently."
+            }
+          ]
+        },
+        {
+          "_type": "timeline",
+          "theme": "dark",
+          "eyebrow": "How it works",
+          "heading": "Three simple",
+          "headingEm": "steps.",
+          "lead": "",
+          "items": [
+            {
+              "title": "Discovery call",
+              "text": "A free conversation to see if we are a good fit."
+            },
+            {
+              "title": "Your plan",
+              "text": "We agree what you want to change and how we will work."
+            },
+            {
+              "title": "Deep work",
+              "text": "Sessions, practices between them, and honest check-ins."
+            }
+          ]
+        },
+        {
+          "_type": "testimonialsBlock",
+          "eyebrow": "In their words",
+          "heading": "What changes",
+          "headingEm": "inside."
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Begin with",
+          "headingEm": "one conversation.",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/?for=1:1%20Deep%20Coaching",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seen",
+      "title": "SEEN — Sheila Mathilakath",
+      "description": "SEEN, a new offering from Sheila Mathilakath. Sign up to hear first.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/himalaya.jpg",
+          "eyebrow": "New",
+          "heading": "SEEN",
+          "headingEm": "",
+          "lead": "For anyone who has felt unseen for too long. Details are on their way.",
+          "buttons": [
+            {
+              "label": "Tell me when it opens",
+              "href": "#updates",
+              "style": "sun"
+            }
+          ],
+          "notice": "Coming soon"
+        },
+        {
+          "_type": "signup",
+          "anchor": "updates",
+          "listName": "SEEN",
+          "eyebrow": "Stay close",
+          "heading": "Be the first",
+          "headingEm": "to know.",
+          "lead": "Leave your name and email, and we will write when SEEN opens."
+        }
+      ]
+    },
+    {
+      "slug": "group-programs",
+      "title": "Group Programs — Sheila Mathilakath",
+      "description": "Group programs with Sheila Mathilakath: Steps to Self Love, Abundance Reset, Wounds to Wisdom and Zero Repeat.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/cedar.jpg",
+          "eyebrow": "Group programs",
+          "heading": "Healing is easier",
+          "headingEm": "in company.",
+          "lead": "Four journeys, each shared with people who understand."
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "The programs",
+          "heading": "Choose your",
+          "headingEm": "journey.",
+          "lead": "",
+          "items": [
+            {
+              "tag": "Group program",
+              "title": "Steps to Self Love",
+              "text": "Small, steady steps towards treating yourself as someone worth caring for.",
+              "linkLabel": "Ask about dates",
+              "href": "/book-a-discovery-call/?for=Steps%20to%20Self%20Love"
+            },
+            {
+              "tag": "Group program",
+              "title": "Abundance Reset",
+              "text": "Look at what you believe about money and receiving, and begin again.",
+              "linkLabel": "Ask about dates",
+              "href": "/book-a-discovery-call/?for=Abundance%20Reset"
+            },
+            {
+              "tag": "Group program",
+              "title": "Wounds to Wisdom",
+              "text": "Turn what hurt you into something that guides you.",
+              "linkLabel": "Ask about dates",
+              "href": "/book-a-discovery-call/?for=Wounds%20to%20Wisdom"
+            },
+            {
+              "tag": "Group program",
+              "title": "Zero Repeat",
+              "text": "See the pattern that keeps coming back, and practise a different choice.",
+              "linkLabel": "Ask about dates",
+              "href": "/book-a-discovery-call/?for=Zero%20Repeat"
+            }
+          ]
+        },
+        {
+          "_type": "community",
+          "eyebrow": "For easy updates",
+          "heading": "Join One Life",
+          "headingEm": "to Love.",
+          "lead": "Hear about new batches and dates first.",
+          "buttons": [
+            {
+              "label": "Join One Life to Love",
+              "href": "#updates",
+              "style": "sun"
+            }
+          ]
+        },
+        {
+          "_type": "signup",
+          "anchor": "updates",
+          "listName": "One Life to Love",
+          "eyebrow": "Stay close",
+          "heading": "New dates,",
+          "headingEm": "in your inbox.",
+          "lead": "Sign up and we will tell you when each program opens."
+        }
+      ]
+    },
+    {
+      "slug": "retreats",
+      "title": "Retreats — Sheila Mathilakath",
+      "description": "I Complete Me and Sacred Feminine retreats with Sheila Mathilakath. Sign up for new dates.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "full",
+          "video": true,
+          "notice": "New dates to be announced",
+          "eyebrow": "Retreats",
+          "heading": "Come home to",
+          "headingEm": "yourself.",
+          "lead": "Two retreats: I Complete Me and Sacred Feminine. Days away from the noise, held in nature.",
+          "buttons": [
+            {
+              "label": "Sign up for updates",
+              "href": "#updates",
+              "style": "sun"
+            },
+            {
+              "label": "See I Complete Me",
+              "href": "#i-complete-me",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "Our retreats",
+          "heading": "Two ways",
+          "headingEm": "to step away.",
+          "lead": "",
+          "items": [
+            {
+              "tag": "For everyone",
+              "title": "I Complete Me",
+              "text": "Four days to rest, heal, reflect and reconnect, with only 30 places.",
+              "linkLabel": "Read about it",
+              "href": "#i-complete-me"
+            },
+            {
+              "tag": "For women",
+              "title": "Sacred Feminine",
+              "text": "Heal what has been handed down, in real sisterhood.",
+              "linkLabel": "Read about it",
+              "href": "#sacred-feminine"
+            }
+          ]
+        },
+        {
+          "_type": "split",
+          "imageSide": "right",
+          "image": "/assets/bloom.jpg",
+          "imageAlt": "Pink dahlias in bloom against a stone wall",
+          "eyebrow": "I Complete Me",
+          "heading": "Learn to",
+          "headingEm": "breathe again.",
+          "lead": "Literally, and figuratively.",
+          "paragraphs": [
+            "We all play many roles and juggle many things. Whether you're in a transition, feeling disconnected from the people around you or searching for your purpose, this retreat helps you silence the noise and hear your inner voice.",
+            "Away from deadlines and screens, you can begin to release your fears and sorrows, and find all the things you no longer remember about yourself."
+          ],
+          "button": {
+            "label": "◯ Try a one-minute pause",
+            "breathe": true,
+            "style": "line"
+          },
+          "anchor": "i-complete-me"
+        },
+        {
+          "_type": "cards",
+          "theme": "dark",
+          "anchor": "experience",
+          "eyebrow": "The experience",
+          "heading": "From sunrise",
+          "headingEm": "to firelight.",
+          "items": [
+            {
+              "tag": "Sunrise",
+              "title": "Yoga",
+              "text": "Bring body, mind and breath into union, with simple practices you can take home."
+            },
+            {
+              "tag": "Heal",
+              "title": "Deep healings",
+              "text": "Inner child, shadow work, womb trauma and ancestral healing."
+            },
+            {
+              "tag": "Feel",
+              "title": "Mindfulness",
+              "text": "Look within, notice stored emotions and gently let them go."
+            },
+            {
+              "tag": "Wander",
+              "title": "Nature walks",
+              "text": "Let your guard down among trees and water, and breathe deeply."
+            },
+            {
+              "tag": "Be still",
+              "title": "Meditation",
+              "text": "In the forest, in the garden, by the water. You'll never again say \"I can't meditate\"."
+            },
+            {
+              "tag": "Move",
+              "title": "Dance & somatics",
+              "text": "Movement and somatic trauma release, so the body can finish what it holds."
+            },
+            {
+              "tag": "Belong",
+              "title": "Healing circle",
+              "text": "Talk, laugh, cry or sit in silence. A non-judgemental space with your tribe."
+            },
+            {
+              "tag": "Firelight",
+              "title": "Campfire & cacao",
+              "text": "Cacao ceremony, night walks and a little shamanic magic. Why so serious?"
+            }
+          ]
+        },
+        {
+          "_type": "cards",
+          "eyebrow": "Your guides",
+          "heading": "Held by people who've",
+          "headingEm": "walked it.",
+          "items": [
+            {
+              "tag": "Master Spirit Life Coach",
+              "title": "Sheila Mathilakath",
+              "text": "Founder of Lumiere24, NLP-K practitioner and Metaphors of Movement coach, using your own language to help you through your challenges.",
+              "linkLabel": "Read more",
+              "href": "/about/"
+            },
+            {
+              "tag": "Yoga guide",
+              "title": "Raji Krishnadevan",
+              "text": "Trained across several schools of yoga, Raji blends the best of each into a practice that suits every body, even the not-so-active ones."
+            }
+          ]
+        },
+        {
+          "_type": "imageBand",
+          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/Rp46Jslider4.jpg",
+          "imageAlt": "A retreat group standing together with mountains behind them",
+          "heading": "Arrive as strangers. Leave as a soul squad."
+        },
+        {
+          "_type": "pricing",
+          "eyebrow": "What's included",
+          "heading": "Everything,",
+          "headingEm": "taken care of.",
+          "included": [
+            "3 nights, 4 days stay",
+            "All meals",
+            "Self-reflection & meditation",
+            "Deep healings",
+            "Family Constellation",
+            "Somatic trauma release",
+            "Cacao ceremony",
+            "Movement & dance",
+            "Daily yoga",
+            "Night walks",
+            "Healing circle"
+          ],
+          "editionTitle": "November 2026, Goa",
+          "editionNote": "Pricing from our last edition at Sohum Spiritual Resort, Arambol. Join the waitlist for new dates and fees.",
+          "prices": [
+            {
+              "amount": "₹33,333",
+              "label": "First 11 participants"
+            },
+            {
+              "amount": "₹39,999",
+              "label": "Thereafter"
+            }
+          ],
+          "razorpayLink": "",
+          "button": {
+            "label": "Sign up for updates",
+            "href": "#updates",
+            "style": "sun"
+          }
+        },
+        {
+          "_type": "testimonialsBlock",
+          "theme": "sand",
+          "eyebrow": "Past participants",
+          "heading": "They came home",
+          "headingEm": "to themselves."
+        },
+        {
+          "_type": "split",
+          "theme": "dark",
+          "imageSide": "right",
+          "image": "/assets/flowers-trees.jpg",
+          "imageAlt": "Flowers beside a stone cottage in a wooded garden",
+          "eyebrow": "For women",
+          "heading": "The Sacred",
+          "headingEm": "Feminine.",
+          "lead": "Inherited family trauma shapes who we are. We pass on to our children what we haven't resolved in ourselves. You can end the cycle.",
+          "paragraphs": [
+            "A women's retreat of inspired conversations and meditation: Family Constellation, intergenerational trauma release, womb cleansing, chakra rebalancing and shadow work, with daily yoga, sound baths, free time in nature and real sisterhood."
+          ],
+          "button": {
+            "label": "Sign up for updates",
+            "href": "#updates",
+            "style": "sun"
+          },
+          "anchor": "sacred-feminine"
+        },
+        {
+          "_type": "accordion",
+          "isFaq": true,
+          "eyebrow": "Good to know",
+          "heading": "Questions,",
+          "headingEm": "answered.",
+          "items": [
+            {
+              "title": "Is accommodation included?",
+              "text": "Yes, accommodation and food are part of the fee. If you'd like to extend your stay, write to us and we'll arrange a special rate."
+            },
+            {
+              "title": "Can I get a refund?",
+              "text": "Tickets are non-refundable unless we cancel the event, in which case you receive a full refund. See the refund policy for details."
+            },
+            {
+              "title": "How can I pay?",
+              "text": "Payments are made through a secure Razorpay link, with several payment options to choose from."
+            },
+            {
+              "title": "Do I need yoga or meditation experience?",
+              "text": "No. The practices are simple, and the yoga suits even those who aren't very active."
+            },
+            {
+              "title": "Can I talk to Sheila before booking?",
+              "text": "Of course. Call or WhatsApp +91 98665 77339."
+            }
+          ]
+        },
+        {
+          "_type": "signup",
+          "anchor": "updates",
+          "listName": "Retreats",
+          "eyebrow": "Stay close",
+          "heading": "Hear about the",
+          "headingEm": "next dates.",
+          "lead": "Sign up to get updates on I Complete Me and Sacred Feminine."
+        }
+      ]
+    },
+    {
+      "slug": "healing-experiences",
+      "title": "Healing Experiences — Sheila Mathilakath",
+      "description": "Sound baths, Metaphors of Movement, trauma healing, tarot reading and past life regression with Sheila Mathilakath.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/flowers-trees.jpg",
+          "eyebrow": "Healing experiences",
+          "heading": "Some things are felt,",
+          "headingEm": "not discussed.",
+          "lead": "Sessions for the body, the breath and the deeper self."
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "Sessions",
+          "heading": "Choose what",
+          "headingEm": "calls you.",
+          "lead": "These experiences support your wellbeing. They do not replace medical or psychological care.",
+          "items": [
+            {
+              "tag": "Sound",
+              "title": "Sound Baths",
+              "text": "Lie back and let sound settle a busy mind. It can ease stress and support rest.",
+              "linkLabel": "Book this",
+              "href": "/book-a-discovery-call/?for=Sound%20Bath"
+            },
+            {
+              "tag": "Language",
+              "title": "Metaphors of Movement",
+              "text": "The pictures in your own words show where you are stuck, and how to move.",
+              "linkLabel": "Book this",
+              "href": "/book-a-discovery-call/?for=Metaphors%20of%20Movement"
+            },
+            {
+              "tag": "Release",
+              "title": "Trauma Healing",
+              "text": "Somatic therapies and breathwork to gently release long-held pain.",
+              "linkLabel": "Book this",
+              "href": "/book-a-discovery-call/?for=Trauma%20Healing"
+            },
+            {
+              "tag": "Guidance",
+              "title": "Tarot Reading",
+              "text": "Bring your questions and see the way forward from a new angle.",
+              "linkLabel": "Book this",
+              "href": "/book-a-discovery-call/?for=Tarot%20Reading"
+            },
+            {
+              "tag": "Exploration",
+              "title": "Past Life Regression",
+              "text": "A guided, deeply relaxed journey to explore stories that may still be shaping you.",
+              "linkLabel": "Book this",
+              "href": "/book-a-discovery-call/?for=Past%20Life%20Regression"
+            }
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Curious, but",
+          "headingEm": "unsure?",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "shop",
+      "title": "Shop — Sheila Mathilakath",
+      "description": "I Complete Me, Big Book of Clichés, Morning Whispers and Power Cards by Sheila Mathilakath.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/cedar.jpg",
+          "eyebrow": "Shop",
+          "heading": "Take a little of this",
+          "headingEm": "home.",
+          "lead": "Books and cards to keep close."
+        },
+        {
+          "_type": "booksBlock",
+          "note": ""
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Would you rather",
+          "headingEm": "talk first?",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "free-resources",
+      "title": "Free Resources — Sheila Mathilakath",
+      "description": "Free videos, meditations, a self-discovery quiz and a WhatsApp community from Sheila Mathilakath.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/himalaya.jpg",
+          "eyebrow": "Free resources",
+          "heading": "Start where you are,",
+          "headingEm": "for free.",
+          "lead": "Watch, listen, reflect or simply sit with others."
+        },
+        {
+          "_type": "cards",
+          "theme": "default",
+          "anchor": "",
+          "eyebrow": "Explore",
+          "heading": "Four free",
+          "headingEm": "doorways.",
+          "lead": "",
+          "items": [
+            {
+              "tag": "Watch",
+              "title": "YouTube channel",
+              "text": "Short talks and reminders for everyday life.",
+              "linkLabel": "Visit the channel",
+              "href": "https://www.youtube.com/@SheilaMathilakath27"
+            },
+            {
+              "tag": "Reflect",
+              "title": "Take the quiz",
+              "text": "A few questions to show you where to begin.",
+              "linkLabel": "Start the quiz",
+              "href": "/quiz/"
+            },
+            {
+              "tag": "Listen",
+              "title": "Free meditations",
+              "text": "Guided pauses for a busy mind.",
+              "linkLabel": "Go to meditations",
+              "href": "#meditations"
+            },
+            {
+              "tag": "Belong",
+              "title": "WhatsApp community",
+              "text": "Live sessions, honest conversations and good company.",
+              "linkLabel": "Join us",
+              "href": "https://chat.whatsapp.com/KNLxjOkxvJy3GNh6cqQ8iz"
+            }
+          ]
+        },
+        {
+          "_type": "meditations",
+          "anchor": "meditations",
+          "theme": "sand",
+          "eyebrow": "Free meditations",
+          "heading": "Press play,",
+          "headingEm": "breathe out.",
+          "lead": "Find a quiet corner and headphones if you have them.",
+          "items": [
+            {
+              "title": "Meditation one",
+              "note": "Coming soon",
+              "audio": ""
+            },
+            {
+              "title": "Meditation two",
+              "note": "Coming soon",
+              "audio": ""
+            }
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Want to go",
+          "headingEm": "deeper?",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "quiz",
+      "title": "Take the quiz — Sheila Mathilakath",
+      "description": "A short quiz to help you find where to begin your inner work.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/cedar.jpg",
+          "eyebrow": "Take the quiz",
+          "heading": "Where do you",
+          "headingEm": "begin?",
+          "lead": "Five questions. No email needed, and nothing is saved."
+        },
+        {
+          "_type": "quiz",
+          "questions": [
+            {
+              "question": "Lately, what do you find yourself thinking?",
+              "answers": [
+                {
+                  "label": "“Nobody really notices me.”",
+                  "result": "unseen"
+                },
+                {
+                  "label": "“I don’t know how to move forward.”",
+                  "result": "stuck"
+                },
+                {
+                  "label": "“Here we go again.”",
+                  "result": "repeating"
+                }
+              ]
+            },
+            {
+              "question": "In your relationships, you most often…",
+              "answers": [
+                {
+                  "label": "Give more than you receive",
+                  "result": "unseen"
+                },
+                {
+                  "label": "Stay where you are, though unhappy",
+                  "result": "stuck"
+                },
+                {
+                  "label": "End up in the same kind of situation",
+                  "result": "repeating"
+                }
+              ]
+            },
+            {
+              "question": "When you try to change, what happens?",
+              "answers": [
+                {
+                  "label": "I put others first and forget myself",
+                  "result": "unseen"
+                },
+                {
+                  "label": "I plan and plan but don’t start",
+                  "result": "stuck"
+                },
+                {
+                  "label": "I start well, then slide back",
+                  "result": "repeating"
+                }
+              ]
+            },
+            {
+              "question": "What would feel like relief?",
+              "answers": [
+                {
+                  "label": "Being truly heard",
+                  "result": "unseen"
+                },
+                {
+                  "label": "Knowing the next step",
+                  "result": "stuck"
+                },
+                {
+                  "label": "Breaking the cycle",
+                  "result": "repeating"
+                }
+              ]
+            },
+            {
+              "question": "Which sentence sounds most like you?",
+              "answers": [
+                {
+                  "label": "I want to matter.",
+                  "result": "unseen"
+                },
+                {
+                  "label": "I want to move.",
+                  "result": "stuck"
+                },
+                {
+                  "label": "I want to be free of this.",
+                  "result": "repeating"
+                }
+              ]
+            }
+          ],
+          "results": [
+            {
+              "key": "unseen",
+              "title": "You want to be seen",
+              "text": "You have been looking after everyone else. Your own voice is waiting.",
+              "linkLabel": "Discover SEEN",
+              "href": "/seen/"
+            },
+            {
+              "key": "stuck",
+              "title": "You are ready to move",
+              "text": "Something underneath is holding you. One-to-one work can help you find it.",
+              "linkLabel": "1:1 Deep Coaching",
+              "href": "/one-to-one-coaching/"
+            },
+            {
+              "key": "repeating",
+              "title": "You are ready to break the loop",
+              "text": "You can already see the pattern. Now it is time to practise something new.",
+              "linkLabel": "See Zero Repeat",
+              "href": "/group-programs/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About — Sheila Mathilakath",
+      "description": "How Sheila Mathilakath’s work has changed, from advertising to deep coaching and healing.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/himalaya.jpg",
+          "eyebrow": "About",
+          "heading": "The work changed,",
+          "headingEm": "because I did.",
+          "lead": ""
+        },
+        {
+          "_type": "split",
+          "imageSide": "left",
+          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
+          "imageAlt": "Portrait of Sheila Mathilakath",
+          "eyebrow": "Where I am now",
+          "heading": "Less advice,",
+          "headingEm": "more depth.",
+          "lead": "I began by helping people think differently. Today I help them feel, release and live differently.",
+          "paragraphs": [
+            "I am still direct. I will still tell you what I see. What has changed is how deeply we go, because a new plan rarely holds while an old wound is running the show."
+          ]
+        },
+        {
+          "_type": "timeline",
+          "theme": "sand",
+          "eyebrow": "How the work has changed",
+          "heading": "From messages",
+          "headingEm": "to meaning.",
+          "lead": "",
+          "items": [
+            {
+              "title": "Understanding people",
+              "text": "More than twenty years in advertising taught me to listen for what people really mean."
+            },
+            {
+              "title": "Building, and beginning again",
+              "text": "Running my own ventures taught me about risk, money and starting over."
+            },
+            {
+              "title": "Coaching for action",
+              "text": "As a coach I asked: what do you want, and what will you do about it?"
+            },
+            {
+              "title": "Going underneath",
+              "text": "Action was not always enough. So I learned to work with the body, the story and inherited pain."
+            },
+            {
+              "title": "Today",
+              "text": "Deep one-to-one work, small groups and retreats, alongside the Aakashic Centre for Healing."
+            }
+          ]
+        },
+        {
+          "_type": "tagCloud",
+          "eyebrow": "What I draw on",
+          "heading": "Tools, used only when",
+          "headingEm": "they serve you.",
+          "tags": [
+            "NLP-K",
+            "Metaphors of Movement",
+            "Trauma healing",
+            "Family Constellation",
+            "Breathwork",
+            "Sound healing",
+            "Akashic Records",
+            "Kundalini Reiki",
+            "EFT",
+            "Angel Tarot",
+            "Bach Flower Remedies",
+            "Access Bars"
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Let’s",
+          "headingEm": "talk.",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "testimonials",
+      "title": "Testimonials & Reviews — Sheila Mathilakath",
+      "description": "What people say after working with Sheila Mathilakath.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/flowers-trees.jpg",
+          "eyebrow": "Testimonials & reviews",
+          "heading": "In their",
+          "headingEm": "own words.",
+          "lead": ""
+        },
+        {
+          "_type": "testimonialsBlock",
+          "eyebrow": "In their words",
+          "heading": "What changes",
+          "headingEm": "inside."
+        },
+        {
+          "_type": "community",
+          "eyebrow": "Worked with me?",
+          "heading": "Share your",
+          "headingEm": "experience.",
+          "lead": "Your words may help someone take their first step.",
+          "buttons": [
+            {
+              "label": "Send a review on WhatsApp",
+              "waMessage": "Hello Sheila, I would like to share my review.",
+              "style": "sun"
+            }
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "",
+          "heading": "Your turn",
+          "headingEm": "to begin.",
+          "lead": "A free, unhurried conversation about where you are.",
+          "button": {
+            "label": "Book a Discovery Call",
+            "href": "/book-a-discovery-call/",
+            "style": "sun"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "book-a-discovery-call",
+      "title": "Book a Discovery Call — Sheila Mathilakath",
+      "description": "Book a free discovery call with Sheila Mathilakath, online or on WhatsApp.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/cedar.jpg",
+          "eyebrow": "Discovery call",
+          "heading": "Take your",
+          "headingEm": "first step.",
+          "lead": "Send the form or message on WhatsApp, whichever feels easier."
+        },
+        {
+          "_type": "bookingForm",
+          "eyebrow": "Book online",
+          "heading": "Tell me a",
+          "headingEm": "little.",
+          "lead": "Choose what you're looking for. If it has a payment link, you can pay right after sending."
+        }
+      ]
+    },
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy — Sheila Mathilakath",
+      "description": "How Sheila Mathilakath collects, uses and protects your personal information.",
+      "sections": [
+        {
+          "_type": "textPage",
+          "heading": "Privacy",
+          "headingEm": "Policy.",
+          "paragraphs": [
+            "Last updated: 14 December 2026",
+            "This policy explains how Sheila Mathilakath (“we”, “us”) handles personal information collected through this website and our services. By using the website you agree to the practices described here.",
+            "## Information we collect",
+            "Details you give us: your name, email address, phone or WhatsApp number, preferred date, the service you are interested in and anything you write in a message or form.",
+            "Information shared during sessions: you may tell us about your health, relationships or personal history. We treat this as confidential.",
+            "Technical information: our hosting and analytics services may record your browser type, device, approximate location and the pages you visit.",
+            "## How we use it",
+            "To reply to you, arrange sessions, programs and retreats, take payments, send updates you asked for, improve the website and meet our legal obligations.",
+            "## Consent",
+            "We process your information with your consent or where the law otherwise allows. You may withdraw consent at any time by writing to us. This does not affect what was done before you withdrew it.",
+            "## Payments",
+            "Payments are handled by Razorpay. Your card and bank details are entered on their service and are not stored by us. Their privacy policy applies to that information.",
+            "## Who we share it with",
+            "We do not sell your personal information. We share it only with service providers who help us run the website and our services, such as hosting, form delivery, payment and messaging providers (including WhatsApp), and when required by law. Some of them may process information outside India.",
+            "## Cookies",
+            "The website may use cookies or similar technology for basic functions and to understand how it is used. You can block cookies in your browser settings.",
+            "## How long we keep it",
+            "We keep personal information only as long as needed for the purposes above, or as required by law, and then delete it.",
+            "## Security",
+            "We take reasonable steps to protect your information. No method of transmission or storage is completely secure.",
+            "## Your rights",
+            "You may ask to see, correct or delete your personal information, withdraw consent, nominate someone to exercise your rights, or raise a complaint, as provided by applicable law including the Digital Personal Data Protection Act, 2023.",
+            "## Children",
+            "Our services are meant for adults. Anyone under 18 needs a parent or guardian’s consent.",
+            "## Changes",
+            "We may update this policy. The date above shows the latest version.",
+            "## Contact and grievances",
+            "Write to sheila@lumiere24.com or call +91 98665 77339. We will respond within a reasonable time."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "terms",
+      "title": "Terms & Conditions — Sheila Mathilakath",
+      "description": "Terms and conditions for using this website and booking services with Sheila Mathilakath.",
+      "sections": [
+        {
+          "_type": "textPage",
+          "heading": "Terms &",
+          "headingEm": "Conditions.",
+          "paragraphs": [
+            "Last updated: 14 December 2026",
+            "These terms apply to your use of this website and to services offered by Sheila Mathilakath. By using the website or booking a service you agree to them.",
+            "## Our services",
+            "We offer coaching, group programs, retreats, healing experiences, books and cards. Details, dates and prices may change.",
+            "## Not medical advice",
+            "Coaching and healing services support personal growth and wellbeing. They are not medical, psychiatric, psychological, legal or financial advice and do not replace care from a qualified professional. Do not stop or change any treatment or medicine because of a session. If you are in crisis or at risk of harm, contact emergency services or a mental health helpline immediately.",
+            "## Your responsibility",
+            "Tell us about any health condition that may affect your participation. You take part by choice and are responsible for your own decisions and actions. Results differ from person to person and are not guaranteed.",
+            "## Eligibility",
+            "You must be 18 or older, or have a parent or guardian’s consent.",
+            "## Bookings and payments",
+            "A booking is confirmed when we acknowledge it and any required payment is received. Payments are processed securely by Razorpay.",
+            "## Cancellations and refunds",
+            "Please see our Refund Policy. If you need to reschedule a session, tell us as early as you can.",
+            "## Confidentiality",
+            "What you share in sessions is kept confidential, except where the law requires disclosure or someone’s safety is at risk. In groups and retreats, please respect the privacy of other participants.",
+            "## Intellectual property",
+            "The text, images, audio, video, books, cards and course material belong to Sheila Mathilakath or their respective owners. Do not copy, record, sell or share them without written permission.",
+            "## Acceptable conduct",
+            "Treat others with respect. We may refuse or end a service if someone’s behaviour puts others at risk or disrupts the group.",
+            "## Links to other sites",
+            "The website links to other services such as WhatsApp, YouTube, Amazon and Razorpay. We are not responsible for their content or practices.",
+            "## Limitation of liability",
+            "To the extent permitted by law, we are not liable for indirect or consequential loss. Our total liability for a service is limited to the amount you paid for it.",
+            "## Governing law",
+            "These terms are governed by the laws of India, and disputes are subject to the jurisdiction of the courts of India.",
+            "## Changes and contact",
+            "We may update these terms. Questions: sheila@lumiere24.com or +91 98665 77339."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "refund-policy",
+      "title": "Refund policy — Sheila Mathilakath",
+      "description": "Refund policy for retreats, sessions and courses.",
+      "sections": [
+        {
+          "_type": "textPage",
+          "heading": "Refund",
+          "headingEm": "policy.",
+          "paragraphs": [
+            "Retreat tickets are non-refundable unless we cancel the event, in which case you receive a full refund.",
+            "For sessions and courses, please write to sheila@lumiere24.com before paying if you have any question about refunds."
+          ]
+        }
+      ]
+    }
+  ]
+}

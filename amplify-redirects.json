@@ -1,0 +1,67 @@
+[
+  {
+    "source": "/aboutus",
+    "target": "/about/",
+    "status": "301"
+  },
+  {
+    "source": "/s/pages/one-on-one-coaching",
+    "target": "/one-to-one-coaching/",
+    "status": "301"
+  },
+  {
+    "source": "/s/pages/programs",
+    "target": "/work-with-me/",
+    "status": "301"
+  },
+  {
+    "source": "/s/pages/retreats",
+    "target": "/retreats/",
+    "status": "301"
+  },
+  {
+    "source": "/s/pages/sacredfeminine",
+    "target": "/retreats/",
+    "status": "301"
+  },
+  {
+    "source": "/s/pages/resources",
+    "target": "/free-resources/",
+    "status": "301"
+  },
+  {
+    "source": "/s/store",
+    "target": "/shop/",
+    "status": "301"
+  },
+  {
+    "source": "/courses/<*>",
+    "target": "/free-resources/",
+    "status": "301"
+  },
+  {
+    "source": "/contactus",
+    "target": "/book-a-discovery-call/",
+    "status": "301"
+  },
+  {
+    "source": "/privacypolicy",
+    "target": "/privacy-policy/",
+    "status": "301"
+  },
+  {
+    "source": "/termsofuse",
+    "target": "/terms/",
+    "status": "301"
+  },
+  {
+    "source": "/refundpolicy",
+    "target": "/refund-policy/",
+    "status": "301"
+  },
+  {
+    "source": "/<*>",
+    "target": "/404.html",
+    "status": "404"
+  }
+]

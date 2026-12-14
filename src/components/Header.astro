@@ -1,0 +1,27 @@
+---
+const { settings } = Astro.props;
+const here = Astro.url.pathname.replace(/\/$/, '');
+const current = (href) => href.replace(/\/$/, '') === here ? 'page' : undefined;
+---
+<header class="header on-dark">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src={settings.logo} alt="" />
+      <span><b>{settings.siteName}</b><small>{settings.tagline}</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      {settings.navigation?.map((l, i) => l.children?.length ? (
+        <div class:list={['has-sub', l.children.some((c) => current(c.href)) && 'active']}>
+          <a href={l.href} aria-current={current(l.href)}>{l.label}</a>
+          <button type="button" class="sub-toggle" aria-label={`Show ${l.label} menu`} aria-expanded="false" aria-controls={`sub-${i}`}></button>
+          <ul class="sub" id={`sub-${i}`}>
+            {l.children.map((c) => <li><a href={c.href} aria-current={current(c.href)}><b>{c.label}</b>{c.note && <small>{c.note}</small>}</a></li>)}
+          </ul>
+        </div>
+      ) : <a href={l.href} aria-current={current(l.href)}>{l.label}</a>)}
+      <a class="btn btn-sun" href={settings.headerButton.href}>{settings.headerButton.label}</a>
+    </nav>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+  <span class="progress"></span>
+</header>

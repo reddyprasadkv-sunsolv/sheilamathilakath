@@ -1,0 +1,13 @@
+---
+import Button from '../Button.astro';
+const { s, settings } = Astro.props;
+---
+<section class="sunrise">
+  <div class="sun"></div>
+  <div class="wrap center reveal">
+    {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+    <h2>{s.heading} <em>{s.headingEm}</em></h2>
+    {s.lead && <p class="lead">{s.lead}</p>}
+    <div class="btns"><Button button={s.button} phone={settings.phone} /></div>
+  </div>
+</section>

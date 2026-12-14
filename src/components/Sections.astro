@@ -1,0 +1,40 @@
+---
+// Maps each content block from the CMS to its design. Editors can reorder or reuse them.
+import Hero from './sections/Hero.astro';
+import Dawn from './sections/Dawn.astro';
+import Finder from './sections/Finder.astro';
+import Stats from './sections/Stats.astro';
+import Split from './sections/Split.astro';
+import PathCards from './sections/PathCards.astro';
+import ImageBand from './sections/ImageBand.astro';
+import Testimonials from './sections/Testimonials.astro';
+import Cards from './sections/Cards.astro';
+import Timeline from './sections/Timeline.astro';
+import TagColumns from './sections/TagColumns.astro';
+import TagCloud from './sections/TagCloud.astro';
+import Accordion from './sections/Accordion.astro';
+import Pricing from './sections/Pricing.astro';
+import Books from './sections/Books.astro';
+import Courses from './sections/Courses.astro';
+import Community from './sections/Community.astro';
+import Cta from './sections/Cta.astro';
+import BookingForm from './sections/BookingForm.astro';
+import TextPage from './sections/TextPage.astro';
+import Signup from './sections/Signup.astro';
+import Quiz from './sections/Quiz.astro';
+import Meditations from './sections/Meditations.astro';
+
+const map = {
+  hero: Hero, dawn: Dawn, finder: Finder, stats: Stats, split: Split, pathCards: PathCards,
+  imageBand: ImageBand, testimonialsBlock: Testimonials, cards: Cards, timeline: Timeline,
+  tagColumns: TagColumns, tagCloud: TagCloud, accordion: Accordion, pricing: Pricing,
+  booksBlock: Books, coursesBlock: Courses, community: Community, cta: Cta,
+  bookingForm: BookingForm, textPage: TextPage,
+  signup: Signup, quiz: Quiz, meditations: Meditations,
+};
+const { sections = [], content } = Astro.props;
+---
+{sections.map((s) => {
+  const Block = map[s._type];
+  return Block && <Block s={s} content={content} settings={content.settings} />;
+})}

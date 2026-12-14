@@ -1,0 +1,16 @@
+---
+import Button from '../Button.astro';
+const { s, settings } = Astro.props;
+---
+<section class:list={['hero', 'on-dark', s.variant === 'short' && 'short']}>
+  {s.video
+    ? <video autoplay muted loop playsinline poster={settings.heroPoster} aria-hidden="true"><source src={settings.heroVideo} type="video/mp4" /></video>
+    : s.image && <img class="bg" src={s.image} alt="" fetchpriority="high" />}
+  <div class="wrap">
+    {s.notice && <span class="notice">{s.notice}</span>}
+    {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
+    <h1>{s.heading} {s.headingEm && <em>{s.headingEm}</em>}</h1>
+    {s.lead && <p class="lead">{s.lead}</p>}
+    {s.buttons?.length > 0 && <div class="btns">{s.buttons.map((b) => <Button button={b} phone={settings.phone} />)}</div>}
+  </div>
+</section>

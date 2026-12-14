@@ -1,0 +1,33 @@
+---
+const { title, description, settings, schema, noindex } = Astro.props;
+const site = Astro.site ?? new URL(settings.siteUrl);
+const canonical = new URL(Astro.url.pathname.replace(/\/?$/, '/'), site).href;
+const image = new URL(Astro.props.image || settings.shareImage || '/assets/moon-poster.jpg', site).href;
+const desc = description || settings.description;
+const { gaId, googleVerification: verification } = settings;
+---
+<title>{title}</title>
+<meta name="description" content={desc} />
+<meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'} />
+{!noindex && <link rel="canonical" href={canonical} />}
+<meta name="author" content={settings.siteName} />
+<meta name="theme-color" content="#12142a" />
+{verification && <meta name="google-site-verification" content={verification} />}
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={settings.siteName} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={desc} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={image} />
+<meta property="og:locale" content="en_IN" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href={settings.logo} />
+<link rel="apple-touch-icon" href={settings.logo} />
+<link rel="sitemap" href="/sitemap-index.xml" />
+<link rel="author" href="/humans.txt" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+{schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
+{gaId && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>}
+{gaId && <script is:inline define:vars={{ gaId }}>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', gaId);</script>}

@@ -1,0 +1,9 @@
+---
+const { s } = Astro.props;
+---
+<section class="section textpage">
+  <div class="wrap prose">
+    <h1 style="font-size:clamp(40px,6vw,72px)">{s.heading} <em>{s.headingEm}</em></h1>
+    {s.paragraphs?.map((p) => p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>)}
+  </div>
+</section>

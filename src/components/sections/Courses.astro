@@ -1,0 +1,28 @@
+---
+import Heading from '../Heading.astro';
+const { s, content } = Astro.props;
+// Free course with a video: watch. Paid course with a link: pay. Otherwise: enquire.
+const action = (c) => {
+  if (c.price === 'Free' && c.videoUrl) return { label: 'Watch free', href: c.videoUrl, external: true };
+  if (c.razorpayLink) return { label: 'Buy with Razorpay', href: c.razorpayLink, external: true };
+  return { label: 'Ask for access', href: `/book-a-discovery-call/?for=${encodeURIComponent(c.title + ' course')}` };
+};
+---
+<section class:list={['section', s.theme]} id={s.anchor}>
+  <div class="wrap">
+    <Heading {...s} class="head reveal" />
+    <div class="cards">
+      {content.courses.map((c) => {
+        const a = action(c);
+        return (
+          <article class="card reveal">
+            <span class="tag">{c.price}</span>
+            <h3>{c.title}</h3>
+            <p>{c.summary}</p>
+            <a class="more" href={a.href} target={a.external ? '_blank' : undefined} rel={a.external ? 'noopener' : undefined}>{a.label}</a>
+          </article>
+        );
+      })}
+    </div>
+  </div>
+</section>

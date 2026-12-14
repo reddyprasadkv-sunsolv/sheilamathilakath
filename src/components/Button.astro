@@ -1,0 +1,10 @@
+---
+import { waLink } from '../lib/content.js';
+const { button, phone, class: extra = '' } = Astro.props;
+const href = button?.waMessage ? waLink(phone, button.waMessage) : button?.href;
+const external = href?.startsWith('http');
+const cls = `btn btn-${button?.style === 'line' ? 'line' : 'sun'} ${extra}`;
+---
+{button?.label && (button.breathe
+  ? <button type="button" class={cls} data-breathe>{button.label}</button>
+  : <a class={cls} href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{button.label}</a>)}

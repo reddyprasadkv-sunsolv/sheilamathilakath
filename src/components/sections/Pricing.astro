@@ -1,0 +1,23 @@
+---
+import Button from '../Button.astro';
+const { s, settings } = Astro.props;
+---
+<section class:list={['section', s.theme]}>
+  <div class="wrap split top">
+    <div class="reveal">
+      <p class="eyebrow">{s.eyebrow}</p>
+      <h2 style="margin-bottom:32px">{s.heading} <em>{s.headingEm}</em></h2>
+      <ul class="checks">{s.included?.map((i) => <li>{i}</li>)}</ul>
+    </div>
+    <div class="reveal stack">
+      <p class="eyebrow">{settings.text.investment}</p>
+      <h3>{s.editionTitle}</h3>
+      <p class="lead">{s.editionNote}</p>
+      <div class="prices">{s.prices?.map((p) => <div class="price"><b>{p.amount}</b><span>{p.label}</span></div>)}</div>
+      <div class="btns">
+        {s.razorpayLink && <a class="btn btn-sun" href={s.razorpayLink} target="_blank" rel="noopener">{settings.text.payRazorpay}</a>}
+        <Button button={s.razorpayLink ? { ...s.button, style: 'line' } : s.button} phone={settings.phone} />
+      </div>
+    </div>
+  </div>
+</section>

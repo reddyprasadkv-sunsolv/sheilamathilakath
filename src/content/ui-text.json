@@ -1,0 +1,72 @@
+[
+  ["Footer and general", [
+    ["waDefault", "WhatsApp: first message when a visitor taps the green button", "Hello Sheila, I have a query."],
+    ["footerExplore", "Footer: first column heading", "Explore"],
+    ["footerConnect", "Footer: second column heading", "Connect"],
+    ["footerFollow", "Footer: third column heading", "Follow"],
+    ["footerWhatsApp", "Footer: WhatsApp link", "WhatsApp"],
+    ["footerCommunity", "Footer: community link", "WhatsApp community"],
+    ["notFoundHeading", "Missing page: heading", "This path ends"],
+    ["notFoundHighlight", "Missing page: highlighted word", "here."],
+    ["notFoundButton", "Missing page: button", "Back to the beginning"]
+  ]],
+  ["Buttons on pages", [
+    ["finderSignature", "Start Here replies: signature", "— Sheila"],
+    ["finderEyebrow", "Start Here replies: small label", "Start here"],
+    ["finderButton", "Start Here replies: button", "Talk to Sheila"],
+    ["finderMore", "Start Here replies: link", "Learn more"],
+    ["finderMessage", "Start Here replies: WhatsApp message ({service} is replaced)", "Hello Sheila, I would like to know more about {service}."],
+    ["bookThis", "Expandable list: booking link", "Book this"],
+    ["investment", "Pricing: small label", "Investment"],
+    ["payRazorpay", "Pricing: payment button", "Pay with Razorpay"],
+    ["buyRazorpay", "Shop: Razorpay button", "Buy with Razorpay"],
+    ["buyLink", "Shop: outside shop button", "Get your copy"],
+    ["askToOrder", "Shop: button when there is no link", "Ask to order"]
+  ]],
+  ["Booking and sign-up forms", [
+    ["formName", "Field: name", "Your name"],
+    ["formEmail", "Field: email", "Email"],
+    ["formPhone", "Field: phone", "Phone / WhatsApp"],
+    ["formDate", "Field: date", "Preferred date (optional)"],
+    ["formInterest", "Field: interest", "I'm interested in"],
+    ["formMessage", "Field: message", "Anything you'd like Sheila to know?"],
+    ["formSubmit", "Booking button (email)", "Send booking request"],
+    ["formSubmitWhatsApp", "Booking button (WhatsApp)", "Send on WhatsApp"],
+    ["formWhatsAppLink", "Link beside the form", "Book on WhatsApp instead"],
+    ["formWhatsAppMessage", "Link beside the form: WhatsApp message", "Hello Sheila, I would like to book a discovery call."],
+    ["formCall", "Word before the phone number", "Call"],
+    ["formMail", "Word before the email address", "Email"],
+    ["formPrivacy", "Privacy note under the booking form", "Your details are used only to reply to you. See our"],
+    ["signupPrivacy", "Privacy note under sign-up", "We use this only to send these updates. See our"],
+    ["privacyLink", "Privacy link words", "privacy policy"],
+    ["signupSubmit", "Sign-up button (email)", "Sign up for updates"],
+    ["signupSubmitWhatsApp", "Sign-up button (WhatsApp)", "Sign up on WhatsApp"],
+    ["thanks", "After sending: heading", "Thank you."],
+    ["sent", "After sending by email", "Your request is on its way. Sheila will be in touch soon."],
+    ["sentWhatsApp", "After opening WhatsApp", "WhatsApp has opened with your details. Press send there to reach Sheila."],
+    ["signupSent", "After sign-up by email", "Thank you. You are on the list."],
+    ["signupWhatsApp", "After sign-up on WhatsApp", "WhatsApp has opened. Press send there to finish signing up."],
+    ["sending", "While sending", "Sending…"],
+    ["sendError", "If sending fails", "That did not send. Please try again, or message us on WhatsApp."],
+    ["payNow", "Pay button after booking", "Pay now with Razorpay"]
+  ]],
+  ["Quiz", [
+    ["quizCount", "Question counter ({n} and {total} are replaced)", "Question {n} of {total}"],
+    ["quizResultLabel", "Result: small label", "Your starting point"],
+    ["quizRestart", "Start again button", "Start again"]
+  ]],
+  ["Breathing exercise", [
+    ["breathClose", "Close button", "Close ✕"],
+    ["breathStart", "Opening word", "Pause."],
+    ["breathStartNote", "Opening line", "Let your shoulders drop."],
+    ["breathIn", "Breathe in", "Breathe in"],
+    ["breathHold", "Hold", "Hold"],
+    ["breathOut", "Breathe out", "Breathe out"],
+    ["breathRound", "Round counter ({n} is replaced)", "Round {n} of 3"],
+    ["breathEnd", "Final words", "That's where it begins."],
+    ["breathEndNote", "Final line", "One breath at a time."],
+    ["breathTalk", "Talk button", "Talk to Sheila"],
+    ["breathAgain", "Repeat button", "Breathe again"],
+    ["breathMessage", "Talk button: WhatsApp message", "Hello Sheila, I just took a breath with you and I would like to talk."]
+  ]]
+]

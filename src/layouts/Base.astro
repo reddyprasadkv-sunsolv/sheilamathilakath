@@ -1,0 +1,24 @@
+---
+import '../styles/global.css';
+import Seo from '../components/Seo.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Overlays from '../components/Overlays.astro';
+const { title, description, settings, schema, noindex, image } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <Seo title={title} description={description} settings={settings} schema={schema} noindex={noindex} image={image} />
+  <script is:inline>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <Header settings={settings} />
+  <main><slot /></main>
+  <Footer settings={settings} />
+  <Overlays settings={settings} />
+  <script>import '../scripts/site.js';</script>
+</body>
+</html>
