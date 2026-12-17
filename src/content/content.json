@@ -68,7 +68,7 @@
     ],
     "headerButton": {
       "label": "Book a Discovery Call",
-      "href": "/book-a-discovery-call/"
+      "href": "https://calendly.com/sheila27/coachwithme"
     },
     "legalLinks": [
       {
@@ -351,14 +351,14 @@
               "title": "You know something must change",
               "text": "But you can’t seem to move.",
               "linkLabel": "Start here",
-              "href": "/start-here/"
+              "href": "/one-to-one-coaching/"
             },
             {
               "tag": "Repeating",
               "title": "The same story, again",
               "text": "New people, new places, the same pattern.",
               "linkLabel": "Start here",
-              "href": "/start-here/"
+              "href": "/intergenerational-trauma-healing/"
             }
           ]
         },
@@ -386,8 +386,8 @@
         {
           "_type": "split",
           "imageSide": "left",
-          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
-          "imageAlt": "Sheila Mathilakath in an orange jacket, arms crossed, smiling",
+          "image": "/assets/sheila-home.png",
+          "imageAlt": "Sheila Mathilakath in a white shirt, chin resting on one hand, smiling",
           "eyebrow": "Meet Sheila",
           "heading": "Tough love,",
           "headingEm": "held gently.",
@@ -459,7 +459,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -578,7 +578,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -653,7 +653,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -667,7 +667,7 @@
         {
           "_type": "hero",
           "variant": "editorial",
-          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
+          "image": "/assets/sheila-coaching.jpg",
           "eyebrow": "1:1 Deep Coaching",
           "heading": "Go beneath",
           "headingEm": "the surface.",
@@ -675,7 +675,7 @@
           "buttons": [
             {
               "label": "Book a Discovery Call",
-              "href": "/book-a-discovery-call/?for=1:1%20Deep%20Coaching",
+              "href": "https://calendly.com/sheila27/coachwithme",
               "style": "sun"
             }
           ]
@@ -711,8 +711,8 @@
               "text": "Deepen connection, improve communication or find your way through a painful situation. LGBTQAI+ friendly."
             },
             {
-              "title": "Money and self-worth",
-              "text": "Limiting beliefs and self-sabotage around money, work and what you deserve."
+              "title": "Self-worth and Self Love",
+              "text": "Limiting beliefs and self-sabotage that keep pulling you back just when things start going well."
             },
             {
               "title": "Anxiety and overwhelm",
@@ -750,7 +750,21 @@
           "_type": "testimonialsBlock",
           "eyebrow": "In their words",
           "heading": "What changes",
-          "headingEm": "inside."
+          "headingEm": "inside.",
+          "quotes": [
+            {
+              "quote": "I met myself – after a long time. I realized that I create my reality.",
+              "name": "Vidhya Vinay"
+            },
+            {
+              "quote": "She equipped me with unique tools and a valuable third-eye perspective to break old patterns and conditionings that even close friends couldn’t help navigate. ♥️",
+              "name": "Sarala Pericherala"
+            },
+            {
+              "quote": "I love the way you infuse humour into even the most serious subjects. It changed my entire approach.",
+              "name": "Latha Sriram"
+            }
+          ]
         },
         {
           "_type": "cta",
@@ -760,7 +774,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/?for=1:1%20Deep%20Coaching",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -769,24 +783,61 @@
     {
       "slug": "seen",
       "title": "SEEN — Sheila Mathilakath",
-      "description": "SEEN, a new offering from Sheila Mathilakath. Sign up to hear first.",
+      "description": "SEEN is a 4-weekend program for women who feel something’s missing but can’t name it yet.",
       "sections": [
         {
           "_type": "hero",
           "variant": "short",
           "image": "/assets/himalaya.jpg",
-          "eyebrow": "New",
+          "eyebrow": "A 4-weekend program",
           "heading": "SEEN",
           "headingEm": "",
-          "lead": "For anyone who has felt unseen for too long. Details are on their way.",
+          "lead": "You can’t put your finger on it. Life looks fine from the outside. But underneath all of that, you feel lost.",
           "buttons": [
             {
-              "label": "Tell me when it opens",
-              "href": "#updates",
+              "label": "Join SEEN",
+              "href": "https://rzp.io/rzp/gNkgbE4",
               "style": "sun"
             }
-          ],
-          "notice": "Coming soon"
+          ]
+        },
+        {
+          "_type": "split",
+          "image": "/assets/bloom.jpg",
+          "imageAlt": "",
+          "heading": "You stopped",
+          "headingEm": "being seen.",
+          "paragraphs": [
+            "You haven’t lost yourself all at once. It happened slowly. A piece left in a relationship that took more than it gave. A piece scattered across years of motherhood. A piece buried under everyone else’s needs. A piece silenced to keep the peace. A piece forgotten while you were busy building a life.",
+            "You stopped being seen. And somewhere along the way, you stopped seeing yourself.",
+            "The ache you feel? It’s the part of you that knows there is more - and is ready to find it."
+          ]
+        },
+        {
+          "_type": "split",
+          "image": "/assets/cedar.jpg",
+          "imageAlt": "",
+          "imageSide": "right",
+          "theme": "sand",
+          "heading": "Introducing",
+          "headingEm": "SEEN",
+          "lead": "A 4-weekend program for women who feel something’s missing but can’t name it yet.",
+          "paragraphs": [
+            "Most women come to me not because something dramatic happened — but because of a slow, creeping sense that they’ve disappeared. They can’t name it. They just know something’s missing.",
+            "SEEN was born from years of working with women exactly like this. Women who are capable, caring, and quietly running on empty. Women who have given so much of themselves that they’ve lost the thread back. This program is the beginning of finding that thread.",
+            "Join now if you’re ready to learn how to recognise your own value."
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "SEEN",
+          "heading": "Because you’ve spent long enough",
+          "headingEm": "being undervalued - even by yourself",
+          "button": {
+            "label": "Join SEEN",
+            "href": "https://rzp.io/rzp/gNkgbE4",
+            "style": "sun"
+          }
         },
         {
           "_type": "signup",
@@ -1200,7 +1251,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -1232,7 +1283,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -1321,7 +1372,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -1541,7 +1592,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -1589,7 +1640,7 @@
           "lead": "A free, unhurried conversation about where you are.",
           "button": {
             "label": "Book a Discovery Call",
-            "href": "/book-a-discovery-call/",
+            "href": "https://calendly.com/sheila27/coachwithme",
             "style": "sun"
           }
         }
@@ -1715,6 +1766,70 @@
             "Retreat tickets are non-refundable unless we cancel the event, in which case you receive a full refund.",
             "For sessions and courses, please write to sheila@lumiere24.com before paying if you have any question about refunds."
           ]
+        }
+      ]
+    },
+    {
+      "slug": "intergenerational-trauma-healing",
+      "title": "Intergenerational Trauma Healing — Sheila Mathilakath",
+      "description": "The Pattern Map™: a focused 90-minute session with Sheila Mathilakath on what sits underneath a pattern that keeps showing up.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/pine-slope.jpg",
+          "eyebrow": "The same story, again",
+          "heading": "Intergenerational",
+          "headingEm": "Trauma Healing",
+          "lead": "You know how, even after everything we’ve worked on, some version of the same thing still shows up?",
+          "buttons": [
+            {
+              "label": "I’d like to explore it",
+              "style": "sun",
+              "waMessage": "Hello Sheila, I’d like the details of The Pattern Map session."
+            }
+          ]
+        },
+        {
+          "_type": "split",
+          "image": "/assets/bloom.jpg",
+          "imageAlt": "Pink dahlias against a stone wall",
+          "imageSide": "left",
+          "heading": "Different situation,",
+          "headingEm": "same old pattern underneath.",
+          "paragraphs": [
+            "That’s usually an emotional response, belief or way of relating that may have been formed much earlier and has simply continued to show up in different areas of our lives."
+          ],
+          "instagram": "https://www.instagram.com/reel/Dc3SDm2Tp6_/",
+          "videoTitle": "Video by Sheila Mathilakath on Instagram"
+        },
+        {
+          "_type": "split",
+          "theme": "sand",
+          "image": "/assets/cedar.jpg",
+          "imageAlt": "A tall cedar tree",
+          "imageSide": "right",
+          "heading": "The Pattern",
+          "headingEm": "Map™",
+          "lead": "I’ve recently put together a process around this called The Pattern Map™.",
+          "paragraphs": [
+            "It’s a focused 90-minute session where we take one issue you’re currently struggling with and gently unpack what’s underneath it — where the pattern may have started, what may be keeping it in place, and how your family or early experiences may connect to it.",
+            "The intention isn’t to dig into the past for the sake of the past.",
+            "It’s to understand the present differently.",
+            "And by the end of this session, you will have a much clearer picture of what is actually happening and what your next step could be."
+          ]
+        },
+        {
+          "_type": "cta",
+          "eyebrow": "Private sessions",
+          "heading": "One live session",
+          "headingEm": "for ₹7,999.",
+          "lead": "I thought of you because of our earlier coaching conversation. I’m opening a few of these sessions privately over the next few weeks, and I’d love to offer one LIVE session for ₹7,999. If you’d like to explore it, just let me know and I’ll share the details.",
+          "button": {
+            "label": "I’d like to explore it",
+            "style": "sun",
+            "waMessage": "Hello Sheila, I’d like the details of The Pattern Map session."
+          }
         }
       ]
     }

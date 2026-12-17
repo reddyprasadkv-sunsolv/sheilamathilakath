@@ -14,7 +14,7 @@ const { title, description, settings, schema, noindex, image } = Astro.props;
   <Seo title={title} description={description} settings={settings} schema={schema} noindex={noindex} image={image} />
   <script is:inline>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body class={Astro.url.pathname === '/' || Astro.url.pathname === import.meta.env.BASE_URL ? 'home' : undefined}>
   <Header settings={settings} />
   <main><slot /></main>
   <Footer settings={settings} />

@@ -42,10 +42,10 @@ const sections = [
   section('split', 'Image beside text', [
     theme, anchor, str('imageSide', 'Image side', { options: { list: ['left', 'right'] } }), media('image', 'Image'), str('imageAlt', 'Image description (for SEO and screen readers)'),
     ...heading, text('lead', 'Introduction'), paragraphs('paragraphs', 'Paragraphs'), one('textLink', 'Text link', 'navItem'), one('button', 'Button', 'button'),
-  ]),
+    str('instagram', 'Instagram video link (shown instead of the photo)'), str('videoTitle', 'Video description')]),
   section('pathCards', 'Large image cards', [theme, anchor, ...heading, list('cards', 'Cards', 'pathCard')]),
   section('imageBand', 'Full-width photo', [media('image', 'Photo'), str('imageAlt', 'Photo description'), str('heading', 'Heading'), text('text', 'Text'), one('button', 'Button', 'button')]),
-  section('testimonialsBlock', 'Testimonials', [theme, ...heading]),
+  section('testimonialsBlock', 'Testimonials', [theme, ...heading, list('quotes', 'Quotes for this page only (leave empty to show the shared testimonials)', 'pageQuote')]),
   section('cards', 'Cards', [theme, str('layout', 'Layout', { options: { list: [
     { title: 'Card grid', value: 'grid' }, { title: 'Large two-column tiles', value: 'tiles' }, { title: 'Numbered contents list', value: 'index' },
   ] } }), anchor, ...heading, text('lead', 'Introduction'), list('items', 'Cards', 'cardItem')]),
@@ -95,6 +95,7 @@ const objects = [
   object('cardItem', 'Card', [str('title', 'Title'), str('tag', 'Small label'), text('text', 'Text'), str('linkLabel', 'Link text'), str('href', 'Link'), str('waMessage', 'Or: WhatsApp message')]),
   object('timelineItem', 'Step', [str('title', 'Title'), text('text', 'Text')]),
   object('tagColumn', 'Column', [str('heading', 'Heading'), str('eyebrow', 'Small label'), str('headingEm', 'Highlighted words'), strings('tags', 'Tags'), one('button', 'Button', 'button')]),
+  object('pageQuote', 'Quote', [text('quote', 'Quote'), str('name', 'Name')]),
   object('accordionItem', 'Item', [str('title', 'Title / question'), text('text', 'Text / answer'), str('bookingName', 'Show “Book this” for')]),
   object('quizQuestion', 'Question', [str('question', 'Question'), list('answers', 'Answers', 'quizAnswer')]),
   object('quizAnswer', 'Answer', [str('label', 'Answer'), str('result', 'Counts towards result (key)')]),

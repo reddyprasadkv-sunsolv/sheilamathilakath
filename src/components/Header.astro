@@ -5,9 +5,9 @@ const current = (href) => href.replace(/\/$/, '') === here ? 'page' : undefined;
 ---
 <header class="header">
   <div class="wrap">
-    <a class="brand" href="/">
-      <img src={settings.logo} alt="" />
-      <span><b>{settings.siteName}</b><small>{settings.tagline}</small></span>
+    <a class="brand logo" href="/" aria-label={`${settings.siteName}, ${settings.tagline}`}>
+      <img class="on-light" src="/assets/logo-stacked-dark.png" alt="" />
+      <img class="on-photo" src="/assets/logo-stacked-light.png" alt="" />
     </a>
     <nav class="nav" id="nav" aria-label="Main">
       {settings.navigation?.map((l, i) => l.children?.length ? (

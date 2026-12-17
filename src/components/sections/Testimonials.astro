@@ -1,12 +1,14 @@
 ---
 import Heading from '../Heading.astro';
 const { s, content } = Astro.props;
+// A page can have its own quotes; otherwise it shows the shared testimonials.
+const quotes = s.quotes?.length ? s.quotes : content.testimonials;
 ---
 <section class:list={['section', s.theme]}>
   <div class="wrap">
     <Heading {...s} class="head center reveal" />
     <div class="quotes">
-      {content.testimonials.map((t) => <figure class="quote reveal"><blockquote>{t.quote}</blockquote><figcaption><cite>{t.name}</cite></figcaption></figure>)}
+      {quotes.map((t) => <figure class="quote reveal"><blockquote>{t.quote}</blockquote><figcaption><cite>{t.name}</cite></figcaption></figure>)}
     </div>
   </div>
 </section>
