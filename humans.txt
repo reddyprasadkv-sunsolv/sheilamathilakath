@@ -1,0 +1,9 @@
+/* TEAM */
+Owner: Sheila Mathilakath
+Contact: sheila@lumiere24.com
+Design and development: Sunsolv Technologies
+
+/* SITE */
+Last update: 2026-12-17
+Language: English
+Built with: Astro, Sanity
